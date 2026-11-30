@@ -1,0 +1,8072 @@
+{
+  "units": "mm",
+  "machine": "Snapmaker 2.0 A350",
+  "jobId": "cf1eafcdaf11",
+  "rotaryAngleDeg": 0,
+  "machineJobState": "completed",
+  "coordinateBasis": "machine XY and toolhead machine Z",
+  "stock": {
+    "topDatum": [
+      176.4,
+      176.5
+    ],
+    "searchFloorZ": 174.4,
+    "brackets": {
+      "west": {
+        "outsideX": 259,
+        "insideX": 262,
+        "y": 267
+      },
+      "east": {
+        "insideX": 307,
+        "outsideX": 312,
+        "y": 267
+      },
+      "south": {
+        "insideY": 207,
+        "outsideY": 206,
+        "x": 284
+      },
+      "north": {
+        "insideY": 298,
+        "outsideY": 305,
+        "x": 284
+      }
+    },
+    "stations": {
+      "east": [
+        {
+          "status": "contact",
+          "point": {
+            "x": 299,
+            "y": 267,
+            "z": 176.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 303,
+            "y": 267,
+            "z": 176.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 307,
+            "y": 267,
+            "z": 176.2
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 312,
+            "y": 267,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 318,
+            "y": 267,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        }
+      ],
+      "west": [
+        {
+          "status": "contact",
+          "point": {
+            "x": 271,
+            "y": 267,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 266,
+            "y": 267,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 262,
+            "y": 267,
+            "z": 176.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 259,
+            "y": 267,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 247,
+            "y": 267,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        }
+      ],
+      "south": [
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 236,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 229,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 224,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 219,
+            "z": 176.5
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 214,
+            "z": 176.6
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 208,
+            "z": 176.5
+          },
+          "spreadMm": 0,
+          "jobId": "ce751e9c03d5"
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 204,
+            "z": 174.4
+          },
+          "jobId": "839d94e699ae"
+        },
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 207,
+            "z": 175.5
+          },
+          "spreadMm": 0,
+          "jobId": "8901b9fb1172"
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 206,
+            "z": 174.4
+          },
+          "evidence": "Approved floor and terminal no-contact event. The sequence stops on first miss.",
+          "jobId": "8901b9fb1172"
+        }
+      ],
+      "north": [
+        {
+          "status": "contact",
+          "point": {
+            "x": 284,
+            "y": 298,
+            "z": 176.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 305,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 310,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 315,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        },
+        {
+          "status": "no_contact",
+          "point": {
+            "x": 284,
+            "y": 321,
+            "z": 174.4
+          },
+          "spreadMm": 0
+        }
+      ]
+    }
+  },
+  "contours": {
+    "left": {
+      "rim": {
+        "point": {
+          "x": 127,
+          "y": 164,
+          "z": 224.4
+        },
+        "spreadMm": 0
+      },
+      "toolheadZ": 219.4,
+      "probeDepthMm": 5,
+      "closed": false,
+      "ending": {
+        "kind": "bounds",
+        "note": "the next step (133.774, 134.78) would leave the bounds X 118..216 Y 135..201"
+      },
+      "compensationTipDiameterMm": 2,
+      "compensationStatus": "Luban configured diameter. Verify the fitted ball diameter before using compensated dimensions for final fit.",
+      "lengths": {
+        "tipCentreMm": 112.842,
+        "surfaceMm": 115.808,
+        "surfaceFromTurnMm": 116.634
+      },
+      "points": [
+        {
+          "index": 0,
+          "tipCentre": {
+            "x": 208,
+            "y": 163
+          },
+          "surface": {
+            "x": 208.814,
+            "y": 163.581
+          },
+          "normal": {
+            "x": 0.814,
+            "y": 0.581
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 1,
+          "tipCentre": {
+            "x": 207.8,
+            "y": 163.2
+          },
+          "surface": {
+            "x": 208.642,
+            "y": 163.739
+          },
+          "normal": {
+            "x": 0.842,
+            "y": 0.539
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 2,
+          "tipCentre": {
+            "x": 207.8,
+            "y": 163.4
+          },
+          "surface": {
+            "x": 208.638,
+            "y": 163.945
+          },
+          "normal": {
+            "x": 0.838,
+            "y": 0.545
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 3,
+          "tipCentre": {
+            "x": 207.6,
+            "y": 163.6
+          },
+          "surface": {
+            "x": 208.425,
+            "y": 164.165
+          },
+          "normal": {
+            "x": 0.825,
+            "y": 0.565
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 4,
+          "tipCentre": {
+            "x": 207.4,
+            "y": 163.8
+          },
+          "surface": {
+            "x": 208.211,
+            "y": 164.386
+          },
+          "normal": {
+            "x": 0.811,
+            "y": 0.586
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 5,
+          "tipCentre": {
+            "x": 207.4,
+            "y": 164
+          },
+          "surface": {
+            "x": 208.206,
+            "y": 164.592
+          },
+          "normal": {
+            "x": 0.806,
+            "y": 0.592
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 6,
+          "tipCentre": {
+            "x": 207.2,
+            "y": 164.2
+          },
+          "surface": {
+            "x": 207.939,
+            "y": 164.874
+          },
+          "normal": {
+            "x": 0.739,
+            "y": 0.674
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 7,
+          "tipCentre": {
+            "x": 207,
+            "y": 164.4
+          },
+          "surface": {
+            "x": 207.724,
+            "y": 165.09
+          },
+          "normal": {
+            "x": 0.724,
+            "y": 0.69
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 8,
+          "tipCentre": {
+            "x": 206.8,
+            "y": 164.6
+          },
+          "surface": {
+            "x": 207.523,
+            "y": 165.291
+          },
+          "normal": {
+            "x": 0.723,
+            "y": 0.691
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 9,
+          "tipCentre": {
+            "x": 206.4,
+            "y": 164.8
+          },
+          "surface": {
+            "x": 207.108,
+            "y": 165.506
+          },
+          "normal": {
+            "x": 0.708,
+            "y": 0.706
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 10,
+          "tipCentre": {
+            "x": 206.562,
+            "y": 164.832
+          },
+          "surface": {
+            "x": 207.27,
+            "y": 165.538
+          },
+          "normal": {
+            "x": 0.708,
+            "y": 0.706
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 11,
+          "tipCentre": {
+            "x": 206.33,
+            "y": 164.994
+          },
+          "surface": {
+            "x": 206.996,
+            "y": 165.74
+          },
+          "normal": {
+            "x": 0.666,
+            "y": 0.746
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 12,
+          "tipCentre": {
+            "x": 206.295,
+            "y": 165.191
+          },
+          "surface": {
+            "x": 206.957,
+            "y": 165.941
+          },
+          "normal": {
+            "x": 0.662,
+            "y": 0.75
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 13,
+          "tipCentre": {
+            "x": 206.063,
+            "y": 165.353
+          },
+          "surface": {
+            "x": 206.641,
+            "y": 166.169
+          },
+          "normal": {
+            "x": 0.578,
+            "y": 0.816
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 14,
+          "tipCentre": {
+            "x": 205.634,
+            "y": 165.48
+          },
+          "surface": {
+            "x": 206.109,
+            "y": 166.36
+          },
+          "normal": {
+            "x": 0.475,
+            "y": 0.88
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 15,
+          "tipCentre": {
+            "x": 205.789,
+            "y": 165.539
+          },
+          "surface": {
+            "x": 206.264,
+            "y": 166.419
+          },
+          "normal": {
+            "x": 0.475,
+            "y": 0.88
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 16,
+          "tipCentre": {
+            "x": 205.345,
+            "y": 165.59
+          },
+          "surface": {
+            "x": 205.706,
+            "y": 166.522
+          },
+          "normal": {
+            "x": 0.361,
+            "y": 0.932
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 17,
+          "tipCentre": {
+            "x": 205.486,
+            "y": 165.675
+          },
+          "surface": {
+            "x": 205.877,
+            "y": 166.595
+          },
+          "normal": {
+            "x": 0.391,
+            "y": 0.92
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 18,
+          "tipCentre": {
+            "x": 205.213,
+            "y": 165.748
+          },
+          "surface": {
+            "x": 205.556,
+            "y": 166.687
+          },
+          "normal": {
+            "x": 0.343,
+            "y": 0.939
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 19,
+          "tipCentre": {
+            "x": 204.94,
+            "y": 165.821
+          },
+          "surface": {
+            "x": 205.254,
+            "y": 166.77
+          },
+          "normal": {
+            "x": 0.314,
+            "y": 0.949
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 20,
+          "tipCentre": {
+            "x": 204.667,
+            "y": 165.894
+          },
+          "surface": {
+            "x": 204.952,
+            "y": 166.852
+          },
+          "normal": {
+            "x": 0.285,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 21,
+          "tipCentre": {
+            "x": 204.394,
+            "y": 165.967
+          },
+          "surface": {
+            "x": 204.652,
+            "y": 166.933
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 22,
+          "tipCentre": {
+            "x": 204.121,
+            "y": 166.04
+          },
+          "surface": {
+            "x": 204.379,
+            "y": 167.006
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 23,
+          "tipCentre": {
+            "x": 203.848,
+            "y": 166.113
+          },
+          "surface": {
+            "x": 204.144,
+            "y": 167.068
+          },
+          "normal": {
+            "x": 0.296,
+            "y": 0.955
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 24,
+          "tipCentre": {
+            "x": 203.575,
+            "y": 166.186
+          },
+          "surface": {
+            "x": 203.903,
+            "y": 167.131
+          },
+          "normal": {
+            "x": 0.328,
+            "y": 0.945
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 25,
+          "tipCentre": {
+            "x": 203.302,
+            "y": 166.259
+          },
+          "surface": {
+            "x": 203.65,
+            "y": 167.197
+          },
+          "normal": {
+            "x": 0.348,
+            "y": 0.938
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 26,
+          "tipCentre": {
+            "x": 203.029,
+            "y": 166.332
+          },
+          "surface": {
+            "x": 203.384,
+            "y": 167.267
+          },
+          "normal": {
+            "x": 0.355,
+            "y": 0.935
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 27,
+          "tipCentre": {
+            "x": 202.929,
+            "y": 166.505
+          },
+          "surface": {
+            "x": 203.284,
+            "y": 167.44
+          },
+          "normal": {
+            "x": 0.355,
+            "y": 0.935
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 28,
+          "tipCentre": {
+            "x": 202.656,
+            "y": 166.578
+          },
+          "surface": {
+            "x": 203.004,
+            "y": 167.516
+          },
+          "normal": {
+            "x": 0.348,
+            "y": 0.938
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 29,
+          "tipCentre": {
+            "x": 202.383,
+            "y": 166.651
+          },
+          "surface": {
+            "x": 202.711,
+            "y": 167.596
+          },
+          "normal": {
+            "x": 0.328,
+            "y": 0.945
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 30,
+          "tipCentre": {
+            "x": 202.11,
+            "y": 166.724
+          },
+          "surface": {
+            "x": 202.417,
+            "y": 167.676
+          },
+          "normal": {
+            "x": 0.307,
+            "y": 0.952
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 31,
+          "tipCentre": {
+            "x": 201.837,
+            "y": 166.797
+          },
+          "surface": {
+            "x": 202.095,
+            "y": 167.763
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 32,
+          "tipCentre": {
+            "x": 201.564,
+            "y": 166.87
+          },
+          "surface": {
+            "x": 201.9,
+            "y": 167.812
+          },
+          "normal": {
+            "x": 0.336,
+            "y": 0.942
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 33,
+          "tipCentre": {
+            "x": 200.386,
+            "y": 167.353
+          },
+          "surface": {
+            "x": 200.744,
+            "y": 168.287
+          },
+          "normal": {
+            "x": 0.358,
+            "y": 0.934
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 34,
+          "tipCentre": {
+            "x": 199.451,
+            "y": 167.678
+          },
+          "surface": {
+            "x": 199.784,
+            "y": 168.621
+          },
+          "normal": {
+            "x": 0.333,
+            "y": 0.943
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 35,
+          "tipCentre": {
+            "x": 198.514,
+            "y": 168.014
+          },
+          "surface": {
+            "x": 198.852,
+            "y": 168.955
+          },
+          "normal": {
+            "x": 0.338,
+            "y": 0.941
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 36,
+          "tipCentre": {
+            "x": 197.574,
+            "y": 168.353
+          },
+          "surface": {
+            "x": 197.821,
+            "y": 169.322
+          },
+          "normal": {
+            "x": 0.247,
+            "y": 0.969
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 37,
+          "tipCentre": {
+            "x": 196.569,
+            "y": 168.511
+          },
+          "surface": {
+            "x": 196.893,
+            "y": 169.457
+          },
+          "normal": {
+            "x": 0.324,
+            "y": 0.946
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 38,
+          "tipCentre": {
+            "x": 195.657,
+            "y": 169.008
+          },
+          "surface": {
+            "x": 196.057,
+            "y": 169.924
+          },
+          "normal": {
+            "x": 0.4,
+            "y": 0.916
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 39,
+          "tipCentre": {
+            "x": 194.714,
+            "y": 169.32
+          },
+          "surface": {
+            "x": 194.827,
+            "y": 170.314
+          },
+          "normal": {
+            "x": 0.113,
+            "y": 0.994
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 40,
+          "tipCentre": {
+            "x": 193.642,
+            "y": 169.265
+          },
+          "surface": {
+            "x": 193.794,
+            "y": 170.253
+          },
+          "normal": {
+            "x": 0.152,
+            "y": 0.988
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 41,
+          "tipCentre": {
+            "x": 194.452,
+            "y": 169.366
+          },
+          "surface": {
+            "x": 194.368,
+            "y": 170.362
+          },
+          "normal": {
+            "x": -0.084,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 42,
+          "tipCentre": {
+            "x": 194.254,
+            "y": 169.397
+          },
+          "surface": {
+            "x": 194.2,
+            "y": 170.396
+          },
+          "normal": {
+            "x": -0.054,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 43,
+          "tipCentre": {
+            "x": 194.025,
+            "y": 169.231
+          },
+          "surface": {
+            "x": 194.072,
+            "y": 170.23
+          },
+          "normal": {
+            "x": 0.047,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 44,
+          "tipCentre": {
+            "x": 193.827,
+            "y": 169.262
+          },
+          "surface": {
+            "x": 193.94,
+            "y": 170.256
+          },
+          "normal": {
+            "x": 0.113,
+            "y": 0.994
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 45,
+          "tipCentre": {
+            "x": 193.629,
+            "y": 169.293
+          },
+          "surface": {
+            "x": 193.819,
+            "y": 170.275
+          },
+          "normal": {
+            "x": 0.19,
+            "y": 0.982
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 46,
+          "tipCentre": {
+            "x": 193.431,
+            "y": 169.324
+          },
+          "surface": {
+            "x": 193.686,
+            "y": 170.291
+          },
+          "normal": {
+            "x": 0.255,
+            "y": 0.967
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 47,
+          "tipCentre": {
+            "x": 193.265,
+            "y": 169.553
+          },
+          "surface": {
+            "x": 193.582,
+            "y": 170.501
+          },
+          "normal": {
+            "x": 0.317,
+            "y": 0.948
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 48,
+          "tipCentre": {
+            "x": 193.067,
+            "y": 169.584
+          },
+          "surface": {
+            "x": 193.368,
+            "y": 170.538
+          },
+          "normal": {
+            "x": 0.301,
+            "y": 0.954
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 49,
+          "tipCentre": {
+            "x": 192.869,
+            "y": 169.615
+          },
+          "surface": {
+            "x": 193.202,
+            "y": 170.558
+          },
+          "normal": {
+            "x": 0.333,
+            "y": 0.943
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 50,
+          "tipCentre": {
+            "x": 192.671,
+            "y": 169.646
+          },
+          "surface": {
+            "x": 193.004,
+            "y": 170.589
+          },
+          "normal": {
+            "x": 0.333,
+            "y": 0.943
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 51,
+          "tipCentre": {
+            "x": 192.473,
+            "y": 169.677
+          },
+          "surface": {
+            "x": 192.774,
+            "y": 170.631
+          },
+          "normal": {
+            "x": 0.301,
+            "y": 0.954
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 52,
+          "tipCentre": {
+            "x": 192.275,
+            "y": 169.708
+          },
+          "surface": {
+            "x": 192.592,
+            "y": 170.656
+          },
+          "normal": {
+            "x": 0.317,
+            "y": 0.948
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 53,
+          "tipCentre": {
+            "x": 192.109,
+            "y": 169.937
+          },
+          "surface": {
+            "x": 192.364,
+            "y": 170.904
+          },
+          "normal": {
+            "x": 0.255,
+            "y": 0.967
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 54,
+          "tipCentre": {
+            "x": 191.911,
+            "y": 169.968
+          },
+          "surface": {
+            "x": 192.1,
+            "y": 170.95
+          },
+          "normal": {
+            "x": 0.189,
+            "y": 0.982
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 55,
+          "tipCentre": {
+            "x": 191.713,
+            "y": 169.999
+          },
+          "surface": {
+            "x": 191.834,
+            "y": 170.992
+          },
+          "normal": {
+            "x": 0.121,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 56,
+          "tipCentre": {
+            "x": 191.515,
+            "y": 170.03
+          },
+          "surface": {
+            "x": 191.569,
+            "y": 171.029
+          },
+          "normal": {
+            "x": 0.054,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 57,
+          "tipCentre": {
+            "x": 191.286,
+            "y": 169.864
+          },
+          "surface": {
+            "x": 191.276,
+            "y": 170.864
+          },
+          "normal": {
+            "x": -0.01,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 58,
+          "tipCentre": {
+            "x": 191.088,
+            "y": 169.895
+          },
+          "surface": {
+            "x": 191.065,
+            "y": 170.895
+          },
+          "normal": {
+            "x": -0.023,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 59,
+          "tipCentre": {
+            "x": 190.89,
+            "y": 169.926
+          },
+          "surface": {
+            "x": 190.866,
+            "y": 170.926
+          },
+          "normal": {
+            "x": -0.024,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 60,
+          "tipCentre": {
+            "x": 190.692,
+            "y": 169.957
+          },
+          "surface": {
+            "x": 190.702,
+            "y": 170.957
+          },
+          "normal": {
+            "x": 0.01,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 61,
+          "tipCentre": {
+            "x": 190.494,
+            "y": 169.988
+          },
+          "surface": {
+            "x": 190.569,
+            "y": 170.985
+          },
+          "normal": {
+            "x": 0.075,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 62,
+          "tipCentre": {
+            "x": 189.498,
+            "y": 170.003
+          },
+          "surface": {
+            "x": 189.422,
+            "y": 171
+          },
+          "normal": {
+            "x": -0.076,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 63,
+          "tipCentre": {
+            "x": 189.26,
+            "y": 169.85
+          },
+          "surface": {
+            "x": 188.987,
+            "y": 170.812
+          },
+          "normal": {
+            "x": -0.273,
+            "y": 0.962
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 64,
+          "tipCentre": {
+            "x": 189.065,
+            "y": 169.893
+          },
+          "surface": {
+            "x": 189.09,
+            "y": 170.893
+          },
+          "normal": {
+            "x": 0.025,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 65,
+          "tipCentre": {
+            "x": 188.012,
+            "y": 169.975
+          },
+          "surface": {
+            "x": 188.048,
+            "y": 170.974
+          },
+          "normal": {
+            "x": 0.036,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 66,
+          "tipCentre": {
+            "x": 186.978,
+            "y": 169.967
+          },
+          "surface": {
+            "x": 186.977,
+            "y": 170.967
+          },
+          "normal": {
+            "x": -0.001,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 67,
+          "tipCentre": {
+            "x": 185.984,
+            "y": 169.973
+          },
+          "surface": {
+            "x": 185.99,
+            "y": 170.973
+          },
+          "normal": {
+            "x": 0.006,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 68,
+          "tipCentre": {
+            "x": 184.984,
+            "y": 169.978
+          },
+          "surface": {
+            "x": 184.995,
+            "y": 170.978
+          },
+          "normal": {
+            "x": 0.011,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 69,
+          "tipCentre": {
+            "x": 183.989,
+            "y": 169.995
+          },
+          "surface": {
+            "x": 183.9,
+            "y": 170.991
+          },
+          "normal": {
+            "x": -0.089,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 70,
+          "tipCentre": {
+            "x": 182.983,
+            "y": 169.8
+          },
+          "surface": {
+            "x": 182.872,
+            "y": 170.794
+          },
+          "normal": {
+            "x": -0.111,
+            "y": 0.994
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 71,
+          "tipCentre": {
+            "x": 181.969,
+            "y": 169.769
+          },
+          "surface": {
+            "x": 181.925,
+            "y": 170.768
+          },
+          "normal": {
+            "x": -0.044,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 72,
+          "tipCentre": {
+            "x": 180.96,
+            "y": 169.71
+          },
+          "surface": {
+            "x": 180.893,
+            "y": 170.708
+          },
+          "normal": {
+            "x": -0.067,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 73,
+          "tipCentre": {
+            "x": 179.956,
+            "y": 169.634
+          },
+          "surface": {
+            "x": 179.978,
+            "y": 170.634
+          },
+          "normal": {
+            "x": 0.022,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 74,
+          "tipCentre": {
+            "x": 178.941,
+            "y": 169.753
+          },
+          "surface": {
+            "x": 178.99,
+            "y": 170.752
+          },
+          "normal": {
+            "x": 0.049,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 75,
+          "tipCentre": {
+            "x": 177.964,
+            "y": 169.731
+          },
+          "surface": {
+            "x": 177.951,
+            "y": 170.731
+          },
+          "normal": {
+            "x": -0.013,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 76,
+          "tipCentre": {
+            "x": 176.972,
+            "y": 169.728
+          },
+          "surface": {
+            "x": 177.07,
+            "y": 170.723
+          },
+          "normal": {
+            "x": 0.098,
+            "y": 0.995
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 77,
+          "tipCentre": {
+            "x": 175.972,
+            "y": 169.927
+          },
+          "surface": {
+            "x": 176.001,
+            "y": 170.927
+          },
+          "normal": {
+            "x": 0.029,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 78,
+          "tipCentre": {
+            "x": 174.985,
+            "y": 169.784
+          },
+          "surface": {
+            "x": 174.834,
+            "y": 170.773
+          },
+          "normal": {
+            "x": -0.151,
+            "y": 0.989
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 79,
+          "tipCentre": {
+            "x": 173.97,
+            "y": 169.622
+          },
+          "surface": {
+            "x": 173.883,
+            "y": 170.618
+          },
+          "normal": {
+            "x": -0.087,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 80,
+          "tipCentre": {
+            "x": 172.949,
+            "y": 169.606
+          },
+          "surface": {
+            "x": 173.108,
+            "y": 170.593
+          },
+          "normal": {
+            "x": 0.159,
+            "y": 0.987
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 81,
+          "tipCentre": {
+            "x": 171.913,
+            "y": 169.949
+          },
+          "surface": {
+            "x": 172.14,
+            "y": 170.923
+          },
+          "normal": {
+            "x": 0.227,
+            "y": 0.974
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 82,
+          "tipCentre": {
+            "x": 171.713,
+            "y": 169.938
+          },
+          "surface": {
+            "x": 171.887,
+            "y": 170.923
+          },
+          "normal": {
+            "x": 0.174,
+            "y": 0.985
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 83,
+          "tipCentre": {
+            "x": 171.513,
+            "y": 169.927
+          },
+          "surface": {
+            "x": 171.57,
+            "y": 170.925
+          },
+          "normal": {
+            "x": 0.057,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 84,
+          "tipCentre": {
+            "x": 171.313,
+            "y": 169.916
+          },
+          "surface": {
+            "x": 171.308,
+            "y": 170.916
+          },
+          "normal": {
+            "x": -0.005,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 85,
+          "tipCentre": {
+            "x": 171.102,
+            "y": 170.105
+          },
+          "surface": {
+            "x": 171.065,
+            "y": 171.104
+          },
+          "normal": {
+            "x": -0.037,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 86,
+          "tipCentre": {
+            "x": 170.902,
+            "y": 170.094
+          },
+          "surface": {
+            "x": 170.831,
+            "y": 171.091
+          },
+          "normal": {
+            "x": -0.071,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 87,
+          "tipCentre": {
+            "x": 170.713,
+            "y": 169.884
+          },
+          "surface": {
+            "x": 170.676,
+            "y": 170.883
+          },
+          "normal": {
+            "x": -0.037,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 88,
+          "tipCentre": {
+            "x": 170.513,
+            "y": 169.873
+          },
+          "surface": {
+            "x": 170.493,
+            "y": 170.873
+          },
+          "normal": {
+            "x": -0.02,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 89,
+          "tipCentre": {
+            "x": 170.313,
+            "y": 169.862
+          },
+          "surface": {
+            "x": 170.293,
+            "y": 170.862
+          },
+          "normal": {
+            "x": -0.02,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 90,
+          "tipCentre": {
+            "x": 170.113,
+            "y": 169.851
+          },
+          "surface": {
+            "x": 170.161,
+            "y": 170.85
+          },
+          "normal": {
+            "x": 0.048,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 91,
+          "tipCentre": {
+            "x": 169.902,
+            "y": 170.04
+          },
+          "surface": {
+            "x": 170.013,
+            "y": 171.034
+          },
+          "normal": {
+            "x": 0.111,
+            "y": 0.994
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 92,
+          "tipCentre": {
+            "x": 169.702,
+            "y": 170.029
+          },
+          "surface": {
+            "x": 169.797,
+            "y": 171.024
+          },
+          "normal": {
+            "x": 0.095,
+            "y": 0.995
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 93,
+          "tipCentre": {
+            "x": 169.502,
+            "y": 170.018
+          },
+          "surface": {
+            "x": 169.565,
+            "y": 171.016
+          },
+          "normal": {
+            "x": 0.063,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 94,
+          "tipCentre": {
+            "x": 169.302,
+            "y": 170.007
+          },
+          "surface": {
+            "x": 169.314,
+            "y": 171.007
+          },
+          "normal": {
+            "x": 0.012,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 95,
+          "tipCentre": {
+            "x": 169.102,
+            "y": 169.996
+          },
+          "surface": {
+            "x": 169.047,
+            "y": 170.994
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 96,
+          "tipCentre": {
+            "x": 168.902,
+            "y": 169.985
+          },
+          "surface": {
+            "x": 168.847,
+            "y": 170.983
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 97,
+          "tipCentre": {
+            "x": 168.702,
+            "y": 169.974
+          },
+          "surface": {
+            "x": 168.647,
+            "y": 170.972
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 98,
+          "tipCentre": {
+            "x": 168.502,
+            "y": 169.963
+          },
+          "surface": {
+            "x": 168.447,
+            "y": 170.961
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 99,
+          "tipCentre": {
+            "x": 168.302,
+            "y": 169.952
+          },
+          "surface": {
+            "x": 168.247,
+            "y": 170.95
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 100,
+          "tipCentre": {
+            "x": 168.102,
+            "y": 169.941
+          },
+          "surface": {
+            "x": 168.047,
+            "y": 170.939
+          },
+          "normal": {
+            "x": -0.055,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 101,
+          "tipCentre": {
+            "x": 167.902,
+            "y": 169.93
+          },
+          "surface": {
+            "x": 167.88,
+            "y": 170.93
+          },
+          "normal": {
+            "x": -0.022,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 102,
+          "tipCentre": {
+            "x": 166.925,
+            "y": 169.933
+          },
+          "surface": {
+            "x": 166.926,
+            "y": 170.933
+          },
+          "normal": {
+            "x": 0.001,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 103,
+          "tipCentre": {
+            "x": 165.924,
+            "y": 169.932
+          },
+          "surface": {
+            "x": 166.015,
+            "y": 170.928
+          },
+          "normal": {
+            "x": 0.091,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 104,
+          "tipCentre": {
+            "x": 164.914,
+            "y": 170.116
+          },
+          "surface": {
+            "x": 165.017,
+            "y": 171.111
+          },
+          "normal": {
+            "x": 0.103,
+            "y": 0.995
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 105,
+          "tipCentre": {
+            "x": 163.929,
+            "y": 170.138
+          },
+          "surface": {
+            "x": 163.967,
+            "y": 171.137
+          },
+          "normal": {
+            "x": 0.038,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 106,
+          "tipCentre": {
+            "x": 162.942,
+            "y": 170.19
+          },
+          "surface": {
+            "x": 163.004,
+            "y": 171.188
+          },
+          "normal": {
+            "x": 0.062,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 107,
+          "tipCentre": {
+            "x": 161.953,
+            "y": 170.261
+          },
+          "surface": {
+            "x": 161.924,
+            "y": 171.261
+          },
+          "normal": {
+            "x": -0.029,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 108,
+          "tipCentre": {
+            "x": 160.94,
+            "y": 170.132
+          },
+          "surface": {
+            "x": 160.898,
+            "y": 171.131
+          },
+          "normal": {
+            "x": -0.042,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 109,
+          "tipCentre": {
+            "x": 159.93,
+            "y": 170.176
+          },
+          "surface": {
+            "x": 159.953,
+            "y": 171.176
+          },
+          "normal": {
+            "x": 0.023,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 110,
+          "tipCentre": {
+            "x": 158.914,
+            "y": 170.178
+          },
+          "surface": {
+            "x": 159.008,
+            "y": 171.174
+          },
+          "normal": {
+            "x": 0.094,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 111,
+          "tipCentre": {
+            "x": 157.906,
+            "y": 170.367
+          },
+          "surface": {
+            "x": 158.014,
+            "y": 171.361
+          },
+          "normal": {
+            "x": 0.108,
+            "y": 0.994
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 112,
+          "tipCentre": {
+            "x": 156.92,
+            "y": 170.393
+          },
+          "surface": {
+            "x": 156.867,
+            "y": 171.392
+          },
+          "normal": {
+            "x": -0.053,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 113,
+          "tipCentre": {
+            "x": 155.927,
+            "y": 170.263
+          },
+          "surface": {
+            "x": 155.882,
+            "y": 171.262
+          },
+          "normal": {
+            "x": -0.045,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 114,
+          "tipCentre": {
+            "x": 154.916,
+            "y": 170.303
+          },
+          "surface": {
+            "x": 154.943,
+            "y": 171.303
+          },
+          "normal": {
+            "x": 0.027,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 115,
+          "tipCentre": {
+            "x": 153.906,
+            "y": 170.318
+          },
+          "surface": {
+            "x": 153.904,
+            "y": 171.318
+          },
+          "normal": {
+            "x": -0.002,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 116,
+          "tipCentre": {
+            "x": 152.892,
+            "y": 170.299
+          },
+          "surface": {
+            "x": 152.777,
+            "y": 171.292
+          },
+          "normal": {
+            "x": -0.115,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 117,
+          "tipCentre": {
+            "x": 151.897,
+            "y": 170.086
+          },
+          "surface": {
+            "x": 151.678,
+            "y": 171.062
+          },
+          "normal": {
+            "x": -0.219,
+            "y": 0.976
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 118,
+          "tipCentre": {
+            "x": 150.896,
+            "y": 169.851
+          },
+          "surface": {
+            "x": 150.632,
+            "y": 170.815
+          },
+          "normal": {
+            "x": -0.264,
+            "y": 0.964
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 119,
+          "tipCentre": {
+            "x": 149.893,
+            "y": 169.537
+          },
+          "surface": {
+            "x": 149.645,
+            "y": 170.506
+          },
+          "normal": {
+            "x": -0.248,
+            "y": 0.969
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 120,
+          "tipCentre": {
+            "x": 148.879,
+            "y": 169.334
+          },
+          "surface": {
+            "x": 148.661,
+            "y": 170.31
+          },
+          "normal": {
+            "x": -0.218,
+            "y": 0.976
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 121,
+          "tipCentre": {
+            "x": 147.891,
+            "y": 169.09
+          },
+          "surface": {
+            "x": 147.555,
+            "y": 170.032
+          },
+          "normal": {
+            "x": -0.336,
+            "y": 0.942
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 122,
+          "tipCentre": {
+            "x": 146.968,
+            "y": 168.653
+          },
+          "surface": {
+            "x": 146.614,
+            "y": 169.588
+          },
+          "normal": {
+            "x": -0.354,
+            "y": 0.935
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 123,
+          "tipCentre": {
+            "x": 145.993,
+            "y": 168.372
+          },
+          "surface": {
+            "x": 145.707,
+            "y": 169.33
+          },
+          "normal": {
+            "x": -0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 124,
+          "tipCentre": {
+            "x": 145.031,
+            "y": 168.074
+          },
+          "surface": {
+            "x": 144.723,
+            "y": 169.025
+          },
+          "normal": {
+            "x": -0.308,
+            "y": 0.951
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 125,
+          "tipCentre": {
+            "x": 144.074,
+            "y": 167.751
+          },
+          "surface": {
+            "x": 143.753,
+            "y": 168.698
+          },
+          "normal": {
+            "x": -0.321,
+            "y": 0.947
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 126,
+          "tipCentre": {
+            "x": 143.126,
+            "y": 167.429
+          },
+          "surface": {
+            "x": 142.813,
+            "y": 168.379
+          },
+          "normal": {
+            "x": -0.313,
+            "y": 0.95
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 127,
+          "tipCentre": {
+            "x": 142.18,
+            "y": 167.127
+          },
+          "surface": {
+            "x": 141.872,
+            "y": 168.078
+          },
+          "normal": {
+            "x": -0.308,
+            "y": 0.951
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 128,
+          "tipCentre": {
+            "x": 141.227,
+            "y": 166.814
+          },
+          "surface": {
+            "x": 141.01,
+            "y": 167.79
+          },
+          "normal": {
+            "x": -0.217,
+            "y": 0.976
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 129,
+          "tipCentre": {
+            "x": 140.215,
+            "y": 166.689
+          },
+          "surface": {
+            "x": 140.018,
+            "y": 167.669
+          },
+          "normal": {
+            "x": -0.197,
+            "y": 0.98
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 130,
+          "tipCentre": {
+            "x": 139.269,
+            "y": 166.42
+          },
+          "surface": {
+            "x": 138.79,
+            "y": 167.298
+          },
+          "normal": {
+            "x": -0.479,
+            "y": 0.878
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 131,
+          "tipCentre": {
+            "x": 138.8,
+            "y": 165.877
+          },
+          "surface": {
+            "x": 138.236,
+            "y": 166.703
+          },
+          "normal": {
+            "x": -0.564,
+            "y": 0.826
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 132,
+          "tipCentre": {
+            "x": 139.113,
+            "y": 166.131
+          },
+          "surface": {
+            "x": 138.592,
+            "y": 166.984
+          },
+          "normal": {
+            "x": -0.521,
+            "y": 0.853
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 133,
+          "tipCentre": {
+            "x": 138.932,
+            "y": 166.046
+          },
+          "surface": {
+            "x": 138.411,
+            "y": 166.899
+          },
+          "normal": {
+            "x": -0.521,
+            "y": 0.853
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 134,
+          "tipCentre": {
+            "x": 138.751,
+            "y": 165.961
+          },
+          "surface": {
+            "x": 138.187,
+            "y": 166.787
+          },
+          "normal": {
+            "x": -0.564,
+            "y": 0.826
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 135,
+          "tipCentre": {
+            "x": 138.57,
+            "y": 165.876
+          },
+          "surface": {
+            "x": 137.995,
+            "y": 166.694
+          },
+          "normal": {
+            "x": -0.575,
+            "y": 0.818
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 136,
+          "tipCentre": {
+            "x": 138.389,
+            "y": 165.791
+          },
+          "surface": {
+            "x": 137.843,
+            "y": 166.629
+          },
+          "normal": {
+            "x": -0.546,
+            "y": 0.838
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 137,
+          "tipCentre": {
+            "x": 138.208,
+            "y": 165.706
+          },
+          "surface": {
+            "x": 137.665,
+            "y": 166.546
+          },
+          "normal": {
+            "x": -0.543,
+            "y": 0.84
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 138,
+          "tipCentre": {
+            "x": 138.113,
+            "y": 165.44
+          },
+          "surface": {
+            "x": 137.543,
+            "y": 166.262
+          },
+          "normal": {
+            "x": -0.57,
+            "y": 0.822
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 139,
+          "tipCentre": {
+            "x": 137.932,
+            "y": 165.355
+          },
+          "surface": {
+            "x": 137.322,
+            "y": 166.148
+          },
+          "normal": {
+            "x": -0.61,
+            "y": 0.793
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 140,
+          "tipCentre": {
+            "x": 137.751,
+            "y": 165.27
+          },
+          "surface": {
+            "x": 137.129,
+            "y": 166.053
+          },
+          "normal": {
+            "x": -0.622,
+            "y": 0.783
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 141,
+          "tipCentre": {
+            "x": 137.57,
+            "y": 165.185
+          },
+          "surface": {
+            "x": 136.91,
+            "y": 165.936
+          },
+          "normal": {
+            "x": -0.66,
+            "y": 0.751
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 142,
+          "tipCentre": {
+            "x": 137.389,
+            "y": 165.1
+          },
+          "surface": {
+            "x": 136.729,
+            "y": 165.851
+          },
+          "normal": {
+            "x": -0.66,
+            "y": 0.751
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 143,
+          "tipCentre": {
+            "x": 137.294,
+            "y": 164.834
+          },
+          "surface": {
+            "x": 136.568,
+            "y": 165.522
+          },
+          "normal": {
+            "x": -0.726,
+            "y": 0.688
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 144,
+          "tipCentre": {
+            "x": 137.113,
+            "y": 164.749
+          },
+          "surface": {
+            "x": 136.36,
+            "y": 165.407
+          },
+          "normal": {
+            "x": -0.753,
+            "y": 0.658
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 145,
+          "tipCentre": {
+            "x": 137.018,
+            "y": 164.483
+          },
+          "surface": {
+            "x": 136.23,
+            "y": 165.099
+          },
+          "normal": {
+            "x": -0.788,
+            "y": 0.616
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 146,
+          "tipCentre": {
+            "x": 136.837,
+            "y": 164.398
+          },
+          "surface": {
+            "x": 136.049,
+            "y": 165.014
+          },
+          "normal": {
+            "x": -0.788,
+            "y": 0.616
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 147,
+          "tipCentre": {
+            "x": 136.742,
+            "y": 164.132
+          },
+          "surface": {
+            "x": 135.954,
+            "y": 164.748
+          },
+          "normal": {
+            "x": -0.788,
+            "y": 0.616
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 148,
+          "tipCentre": {
+            "x": 136.561,
+            "y": 164.047
+          },
+          "surface": {
+            "x": 135.761,
+            "y": 164.647
+          },
+          "normal": {
+            "x": -0.8,
+            "y": 0.6
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 149,
+          "tipCentre": {
+            "x": 136.466,
+            "y": 163.781
+          },
+          "surface": {
+            "x": 135.677,
+            "y": 164.395
+          },
+          "normal": {
+            "x": -0.789,
+            "y": 0.614
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 150,
+          "tipCentre": {
+            "x": 136.285,
+            "y": 163.696
+          },
+          "surface": {
+            "x": 135.475,
+            "y": 164.282
+          },
+          "normal": {
+            "x": -0.81,
+            "y": 0.586
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 151,
+          "tipCentre": {
+            "x": 136.19,
+            "y": 163.43
+          },
+          "surface": {
+            "x": 135.381,
+            "y": 164.017
+          },
+          "normal": {
+            "x": -0.809,
+            "y": 0.587
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 152,
+          "tipCentre": {
+            "x": 135.51,
+            "y": 162.506
+          },
+          "surface": {
+            "x": 134.728,
+            "y": 163.129
+          },
+          "normal": {
+            "x": -0.782,
+            "y": 0.623
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 153,
+          "tipCentre": {
+            "x": 134.833,
+            "y": 161.731
+          },
+          "surface": {
+            "x": 134.058,
+            "y": 162.363
+          },
+          "normal": {
+            "x": -0.775,
+            "y": 0.632
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 154,
+          "tipCentre": {
+            "x": 134.212,
+            "y": 160.914
+          },
+          "surface": {
+            "x": 133.416,
+            "y": 161.519
+          },
+          "normal": {
+            "x": -0.796,
+            "y": 0.605
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 155,
+          "tipCentre": {
+            "x": 133.606,
+            "y": 160.118
+          },
+          "surface": {
+            "x": 132.815,
+            "y": 160.73
+          },
+          "normal": {
+            "x": -0.791,
+            "y": 0.612
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 156,
+          "tipCentre": {
+            "x": 132.992,
+            "y": 159.337
+          },
+          "surface": {
+            "x": 132.206,
+            "y": 159.956
+          },
+          "normal": {
+            "x": -0.786,
+            "y": 0.619
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 157,
+          "tipCentre": {
+            "x": 132.373,
+            "y": 158.552
+          },
+          "surface": {
+            "x": 131.585,
+            "y": 159.167
+          },
+          "normal": {
+            "x": -0.788,
+            "y": 0.615
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 158,
+          "tipCentre": {
+            "x": 131.759,
+            "y": 157.758
+          },
+          "surface": {
+            "x": 130.968,
+            "y": 158.37
+          },
+          "normal": {
+            "x": -0.791,
+            "y": 0.612
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 159,
+          "tipCentre": {
+            "x": 131.146,
+            "y": 156.968
+          },
+          "surface": {
+            "x": 130.357,
+            "y": 157.582
+          },
+          "normal": {
+            "x": -0.789,
+            "y": 0.614
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 160,
+          "tipCentre": {
+            "x": 130.532,
+            "y": 156.18
+          },
+          "surface": {
+            "x": 129.685,
+            "y": 156.712
+          },
+          "normal": {
+            "x": -0.847,
+            "y": 0.532
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 161,
+          "tipCentre": {
+            "x": 130.076,
+            "y": 155.268
+          },
+          "surface": {
+            "x": 129.219,
+            "y": 155.784
+          },
+          "normal": {
+            "x": -0.857,
+            "y": 0.516
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 162,
+          "tipCentre": {
+            "x": 129.485,
+            "y": 154.44
+          },
+          "surface": {
+            "x": 128.611,
+            "y": 154.926
+          },
+          "normal": {
+            "x": -0.874,
+            "y": 0.486
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 163,
+          "tipCentre": {
+            "x": 129.086,
+            "y": 153.491
+          },
+          "surface": {
+            "x": 128.1,
+            "y": 153.657
+          },
+          "normal": {
+            "x": -0.986,
+            "y": 0.166
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 164,
+          "tipCentre": {
+            "x": 129.111,
+            "y": 152.751
+          },
+          "surface": {
+            "x": 128.111,
+            "y": 152.74
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.011
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 165,
+          "tipCentre": {
+            "x": 129.16,
+            "y": 153.151
+          },
+          "surface": {
+            "x": 128.16,
+            "y": 153.151
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 166,
+          "tipCentre": {
+            "x": 129.089,
+            "y": 152.964
+          },
+          "surface": {
+            "x": 128.089,
+            "y": 152.937
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.027
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 167,
+          "tipCentre": {
+            "x": 129.205,
+            "y": 152.706
+          },
+          "surface": {
+            "x": 128.205,
+            "y": 152.695
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.011
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 168,
+          "tipCentre": {
+            "x": 129.134,
+            "y": 152.519
+          },
+          "surface": {
+            "x": 128.134,
+            "y": 152.537
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.018
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 169,
+          "tipCentre": {
+            "x": 129.063,
+            "y": 152.332
+          },
+          "surface": {
+            "x": 128.063,
+            "y": 152.352
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.02
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 170,
+          "tipCentre": {
+            "x": 129.179,
+            "y": 152.074
+          },
+          "surface": {
+            "x": 128.179,
+            "y": 152.097
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 171,
+          "tipCentre": {
+            "x": 129.108,
+            "y": 151.887
+          },
+          "surface": {
+            "x": 128.11,
+            "y": 151.956
+          },
+          "normal": {
+            "x": -0.998,
+            "y": 0.069
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 172,
+          "tipCentre": {
+            "x": 129.037,
+            "y": 151.7
+          },
+          "surface": {
+            "x": 128.037,
+            "y": 151.723
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 173,
+          "tipCentre": {
+            "x": 129.153,
+            "y": 151.442
+          },
+          "surface": {
+            "x": 128.153,
+            "y": 151.465
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 174,
+          "tipCentre": {
+            "x": 129.082,
+            "y": 151.255
+          },
+          "surface": {
+            "x": 128.084,
+            "y": 151.324
+          },
+          "normal": {
+            "x": -0.998,
+            "y": 0.069
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 175,
+          "tipCentre": {
+            "x": 129.011,
+            "y": 151.068
+          },
+          "surface": {
+            "x": 128.011,
+            "y": 151.091
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 176,
+          "tipCentre": {
+            "x": 129.127,
+            "y": 150.81
+          },
+          "surface": {
+            "x": 128.127,
+            "y": 150.833
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 177,
+          "tipCentre": {
+            "x": 129.056,
+            "y": 150.623
+          },
+          "surface": {
+            "x": 128.056,
+            "y": 150.63
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.007
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 178,
+          "tipCentre": {
+            "x": 128.985,
+            "y": 150.436
+          },
+          "surface": {
+            "x": 127.985,
+            "y": 150.415
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.021
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 179,
+          "tipCentre": {
+            "x": 129.101,
+            "y": 150.178
+          },
+          "surface": {
+            "x": 128.101,
+            "y": 150.171
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.007
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 180,
+          "tipCentre": {
+            "x": 129.03,
+            "y": 149.991
+          },
+          "surface": {
+            "x": 128.03,
+            "y": 149.984
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.007
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 181,
+          "tipCentre": {
+            "x": 129.146,
+            "y": 149.733
+          },
+          "surface": {
+            "x": 128.146,
+            "y": 149.712
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.021
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 182,
+          "tipCentre": {
+            "x": 129.075,
+            "y": 149.546
+          },
+          "surface": {
+            "x": 128.075,
+            "y": 149.52
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.026
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 183,
+          "tipCentre": {
+            "x": 129.004,
+            "y": 149.359
+          },
+          "surface": {
+            "x": 128.004,
+            "y": 149.374
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.015
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 184,
+          "tipCentre": {
+            "x": 129.12,
+            "y": 149.101
+          },
+          "surface": {
+            "x": 128.12,
+            "y": 149.101
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 185,
+          "tipCentre": {
+            "x": 129.049,
+            "y": 148.914
+          },
+          "surface": {
+            "x": 128.05,
+            "y": 148.964
+          },
+          "normal": {
+            "x": -0.999,
+            "y": 0.05
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 186,
+          "tipCentre": {
+            "x": 129.005,
+            "y": 147.779
+          },
+          "surface": {
+            "x": 128.005,
+            "y": 147.805
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.026
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 187,
+          "tipCentre": {
+            "x": 128.994,
+            "y": 146.776
+          },
+          "surface": {
+            "x": 127.994,
+            "y": 146.792
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.016
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 188,
+          "tipCentre": {
+            "x": 128.974,
+            "y": 145.78
+          },
+          "surface": {
+            "x": 127.974,
+            "y": 145.804
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.024
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 189,
+          "tipCentre": {
+            "x": 128.947,
+            "y": 144.783
+          },
+          "surface": {
+            "x": 127.947,
+            "y": 144.808
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.025
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 190,
+          "tipCentre": {
+            "x": 128.924,
+            "y": 143.781
+          },
+          "surface": {
+            "x": 127.924,
+            "y": 143.804
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.023
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 191,
+          "tipCentre": {
+            "x": 128.901,
+            "y": 142.781
+          },
+          "surface": {
+            "x": 127.901,
+            "y": 142.803
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.022
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 192,
+          "tipCentre": {
+            "x": 128.879,
+            "y": 141.781
+          },
+          "surface": {
+            "x": 127.882,
+            "y": 141.704
+          },
+          "normal": {
+            "x": -0.997,
+            "y": -0.077
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 193,
+          "tipCentre": {
+            "x": 129.055,
+            "y": 140.777
+          },
+          "surface": {
+            "x": 128.098,
+            "y": 140.486
+          },
+          "normal": {
+            "x": -0.957,
+            "y": -0.291
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 194,
+          "tipCentre": {
+            "x": 129.472,
+            "y": 139.767
+          },
+          "surface": {
+            "x": 128.655,
+            "y": 139.191
+          },
+          "normal": {
+            "x": -0.817,
+            "y": -0.576
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 195,
+          "tipCentre": {
+            "x": 129.1,
+            "y": 140.495
+          },
+          "surface": {
+            "x": 128.229,
+            "y": 140.003
+          },
+          "normal": {
+            "x": -0.871,
+            "y": -0.492
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 196,
+          "tipCentre": {
+            "x": 129.138,
+            "y": 140.299
+          },
+          "surface": {
+            "x": 128.274,
+            "y": 139.795
+          },
+          "normal": {
+            "x": -0.864,
+            "y": -0.504
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 197,
+          "tipCentre": {
+            "x": 129.373,
+            "y": 140.141
+          },
+          "surface": {
+            "x": 128.537,
+            "y": 139.592
+          },
+          "normal": {
+            "x": -0.836,
+            "y": -0.549
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 198,
+          "tipCentre": {
+            "x": 129.411,
+            "y": 139.945
+          },
+          "surface": {
+            "x": 128.577,
+            "y": 139.393
+          },
+          "normal": {
+            "x": -0.834,
+            "y": -0.552
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 199,
+          "tipCentre": {
+            "x": 129.646,
+            "y": 139.787
+          },
+          "surface": {
+            "x": 128.857,
+            "y": 139.172
+          },
+          "normal": {
+            "x": -0.789,
+            "y": -0.615
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 200,
+          "tipCentre": {
+            "x": 129.684,
+            "y": 139.591
+          },
+          "surface": {
+            "x": 128.894,
+            "y": 138.978
+          },
+          "normal": {
+            "x": -0.79,
+            "y": -0.613
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 201,
+          "tipCentre": {
+            "x": 129.919,
+            "y": 139.433
+          },
+          "surface": {
+            "x": 129.097,
+            "y": 138.864
+          },
+          "normal": {
+            "x": -0.822,
+            "y": -0.569
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 202,
+          "tipCentre": {
+            "x": 129.957,
+            "y": 139.237
+          },
+          "surface": {
+            "x": 129.143,
+            "y": 138.656
+          },
+          "normal": {
+            "x": -0.814,
+            "y": -0.581
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 203,
+          "tipCentre": {
+            "x": 130.192,
+            "y": 139.079
+          },
+          "surface": {
+            "x": 129.353,
+            "y": 138.534
+          },
+          "normal": {
+            "x": -0.839,
+            "y": -0.545
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 204,
+          "tipCentre": {
+            "x": 130.23,
+            "y": 138.883
+          },
+          "surface": {
+            "x": 129.408,
+            "y": 138.314
+          },
+          "normal": {
+            "x": -0.822,
+            "y": -0.569
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 205,
+          "tipCentre": {
+            "x": 130.268,
+            "y": 138.687
+          },
+          "surface": {
+            "x": 129.429,
+            "y": 138.143
+          },
+          "normal": {
+            "x": -0.839,
+            "y": -0.544
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 206,
+          "tipCentre": {
+            "x": 130.502,
+            "y": 138.529
+          },
+          "surface": {
+            "x": 129.687,
+            "y": 137.949
+          },
+          "normal": {
+            "x": -0.815,
+            "y": -0.58
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 207,
+          "tipCentre": {
+            "x": 130.54,
+            "y": 138.333
+          },
+          "surface": {
+            "x": 129.717,
+            "y": 137.765
+          },
+          "normal": {
+            "x": -0.823,
+            "y": -0.568
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 208,
+          "tipCentre": {
+            "x": 130.774,
+            "y": 138.175
+          },
+          "surface": {
+            "x": 129.983,
+            "y": 137.563
+          },
+          "normal": {
+            "x": -0.791,
+            "y": -0.612
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 209,
+          "tipCentre": {
+            "x": 130.812,
+            "y": 137.979
+          },
+          "surface": {
+            "x": 130.021,
+            "y": 137.367
+          },
+          "normal": {
+            "x": -0.791,
+            "y": -0.612
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 210,
+          "tipCentre": {
+            "x": 131.047,
+            "y": 137.821
+          },
+          "surface": {
+            "x": 130.257,
+            "y": 137.208
+          },
+          "normal": {
+            "x": -0.79,
+            "y": -0.613
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 211,
+          "tipCentre": {
+            "x": 131.085,
+            "y": 137.625
+          },
+          "surface": {
+            "x": 130.307,
+            "y": 136.997
+          },
+          "normal": {
+            "x": -0.778,
+            "y": -0.628
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 212,
+          "tipCentre": {
+            "x": 131.32,
+            "y": 137.467
+          },
+          "surface": {
+            "x": 130.531,
+            "y": 136.852
+          },
+          "normal": {
+            "x": -0.789,
+            "y": -0.615
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 213,
+          "tipCentre": {
+            "x": 131.358,
+            "y": 137.271
+          },
+          "surface": {
+            "x": 130.591,
+            "y": 136.629
+          },
+          "normal": {
+            "x": -0.767,
+            "y": -0.642
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 214,
+          "tipCentre": {
+            "x": 131.593,
+            "y": 137.113
+          },
+          "surface": {
+            "x": 130.792,
+            "y": 136.515
+          },
+          "normal": {
+            "x": -0.801,
+            "y": -0.598
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 215,
+          "tipCentre": {
+            "x": 132.25,
+            "y": 136.145
+          },
+          "surface": {
+            "x": 131.433,
+            "y": 135.568
+          },
+          "normal": {
+            "x": -0.817,
+            "y": -0.577
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 216,
+          "tipCentre": {
+            "x": 132.847,
+            "y": 135.338
+          },
+          "surface": {
+            "x": 132.043,
+            "y": 134.743
+          },
+          "normal": {
+            "x": -0.804,
+            "y": -0.595
+          },
+          "confirmed": false,
+          "spreadMm": null
+        }
+      ]
+    },
+    "right": {
+      "rim": {
+        "point": {
+          "x": 127,
+          "y": 234,
+          "z": 218.2
+        },
+        "spreadMm": 0.1
+      },
+      "toolheadZ": 213.2,
+      "probeDepthMm": 5,
+      "closed": false,
+      "ending": {
+        "kind": "bounds",
+        "note": "the next step (135.178, 202.987) would leave the bounds X 116..222 Y 203..268"
+      },
+      "compensationTipDiameterMm": 2,
+      "compensationStatus": "Luban configured diameter. Verify the fitted ball diameter before using compensated dimensions for final fit.",
+      "lengths": {
+        "tipCentreMm": 116.476,
+        "surfaceMm": 119.632,
+        "surfaceFromTurnMm": 120.293
+      },
+      "points": [
+        {
+          "index": 0,
+          "tipCentre": {
+            "x": 208.6,
+            "y": 234
+          },
+          "surface": {
+            "x": 209.414,
+            "y": 234.581
+          },
+          "normal": {
+            "x": 0.814,
+            "y": 0.581
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 1,
+          "tipCentre": {
+            "x": 208.4,
+            "y": 234.2
+          },
+          "surface": {
+            "x": 209.187,
+            "y": 234.817
+          },
+          "normal": {
+            "x": 0.787,
+            "y": 0.617
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 2,
+          "tipCentre": {
+            "x": 208.4,
+            "y": 234.4
+          },
+          "surface": {
+            "x": 209.21,
+            "y": 234.986
+          },
+          "normal": {
+            "x": 0.81,
+            "y": 0.586
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 3,
+          "tipCentre": {
+            "x": 208.2,
+            "y": 234.6
+          },
+          "surface": {
+            "x": 209.011,
+            "y": 235.185
+          },
+          "normal": {
+            "x": 0.811,
+            "y": 0.585
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 4,
+          "tipCentre": {
+            "x": 208,
+            "y": 234.8
+          },
+          "surface": {
+            "x": 208.811,
+            "y": 235.385
+          },
+          "normal": {
+            "x": 0.811,
+            "y": 0.585
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 5,
+          "tipCentre": {
+            "x": 207.8,
+            "y": 235
+          },
+          "surface": {
+            "x": 208.572,
+            "y": 235.636
+          },
+          "normal": {
+            "x": 0.772,
+            "y": 0.636
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 6,
+          "tipCentre": {
+            "x": 207.8,
+            "y": 235.2
+          },
+          "surface": {
+            "x": 208.55,
+            "y": 235.862
+          },
+          "normal": {
+            "x": 0.75,
+            "y": 0.662
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 7,
+          "tipCentre": {
+            "x": 207.6,
+            "y": 235.4
+          },
+          "surface": {
+            "x": 208.298,
+            "y": 236.116
+          },
+          "normal": {
+            "x": 0.698,
+            "y": 0.716
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 8,
+          "tipCentre": {
+            "x": 207.2,
+            "y": 235.6
+          },
+          "surface": {
+            "x": 207.821,
+            "y": 236.384
+          },
+          "normal": {
+            "x": 0.621,
+            "y": 0.784
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 9,
+          "tipCentre": {
+            "x": 207.362,
+            "y": 235.632
+          },
+          "surface": {
+            "x": 207.983,
+            "y": 236.416
+          },
+          "normal": {
+            "x": 0.621,
+            "y": 0.784
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 10,
+          "tipCentre": {
+            "x": 206.933,
+            "y": 235.759
+          },
+          "surface": {
+            "x": 207.451,
+            "y": 236.615
+          },
+          "normal": {
+            "x": 0.518,
+            "y": 0.856
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 11,
+          "tipCentre": {
+            "x": 207.088,
+            "y": 235.818
+          },
+          "surface": {
+            "x": 207.633,
+            "y": 236.656
+          },
+          "normal": {
+            "x": 0.545,
+            "y": 0.838
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 12,
+          "tipCentre": {
+            "x": 206.832,
+            "y": 235.937
+          },
+          "surface": {
+            "x": 207.333,
+            "y": 236.802
+          },
+          "normal": {
+            "x": 0.501,
+            "y": 0.865
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 13,
+          "tipCentre": {
+            "x": 206.576,
+            "y": 236.056
+          },
+          "surface": {
+            "x": 207.05,
+            "y": 236.937
+          },
+          "normal": {
+            "x": 0.474,
+            "y": 0.881
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 14,
+          "tipCentre": {
+            "x": 206.32,
+            "y": 236.175
+          },
+          "surface": {
+            "x": 206.796,
+            "y": 237.054
+          },
+          "normal": {
+            "x": 0.476,
+            "y": 0.879
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 15,
+          "tipCentre": {
+            "x": 206.064,
+            "y": 236.294
+          },
+          "surface": {
+            "x": 206.532,
+            "y": 237.178
+          },
+          "normal": {
+            "x": 0.468,
+            "y": 0.884
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 16,
+          "tipCentre": {
+            "x": 205.808,
+            "y": 236.413
+          },
+          "surface": {
+            "x": 206.279,
+            "y": 237.295
+          },
+          "normal": {
+            "x": 0.471,
+            "y": 0.882
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 17,
+          "tipCentre": {
+            "x": 205.552,
+            "y": 236.532
+          },
+          "surface": {
+            "x": 206.03,
+            "y": 237.41
+          },
+          "normal": {
+            "x": 0.478,
+            "y": 0.878
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 18,
+          "tipCentre": {
+            "x": 205.484,
+            "y": 236.72
+          },
+          "surface": {
+            "x": 205.945,
+            "y": 237.608
+          },
+          "normal": {
+            "x": 0.461,
+            "y": 0.888
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 19,
+          "tipCentre": {
+            "x": 205.04,
+            "y": 236.771
+          },
+          "surface": {
+            "x": 205.453,
+            "y": 237.682
+          },
+          "normal": {
+            "x": 0.413,
+            "y": 0.911
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 20,
+          "tipCentre": {
+            "x": 205.181,
+            "y": 236.856
+          },
+          "surface": {
+            "x": 205.594,
+            "y": 237.767
+          },
+          "normal": {
+            "x": 0.413,
+            "y": 0.911
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 21,
+          "tipCentre": {
+            "x": 204.908,
+            "y": 236.929
+          },
+          "surface": {
+            "x": 205.259,
+            "y": 237.865
+          },
+          "normal": {
+            "x": 0.351,
+            "y": 0.936
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 22,
+          "tipCentre": {
+            "x": 204.635,
+            "y": 237.002
+          },
+          "surface": {
+            "x": 204.928,
+            "y": 237.958
+          },
+          "normal": {
+            "x": 0.293,
+            "y": 0.956
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 23,
+          "tipCentre": {
+            "x": 204.362,
+            "y": 237.075
+          },
+          "surface": {
+            "x": 204.647,
+            "y": 238.033
+          },
+          "normal": {
+            "x": 0.285,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 24,
+          "tipCentre": {
+            "x": 204.089,
+            "y": 237.148
+          },
+          "surface": {
+            "x": 204.347,
+            "y": 238.114
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 25,
+          "tipCentre": {
+            "x": 203.816,
+            "y": 237.221
+          },
+          "surface": {
+            "x": 204.074,
+            "y": 238.187
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 26,
+          "tipCentre": {
+            "x": 203.543,
+            "y": 237.294
+          },
+          "surface": {
+            "x": 203.801,
+            "y": 238.26
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 27,
+          "tipCentre": {
+            "x": 203.27,
+            "y": 237.367
+          },
+          "surface": {
+            "x": 203.528,
+            "y": 238.333
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 28,
+          "tipCentre": {
+            "x": 202.997,
+            "y": 237.44
+          },
+          "surface": {
+            "x": 203.255,
+            "y": 238.406
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 29,
+          "tipCentre": {
+            "x": 202.724,
+            "y": 237.513
+          },
+          "surface": {
+            "x": 202.982,
+            "y": 238.479
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 30,
+          "tipCentre": {
+            "x": 202.451,
+            "y": 237.586
+          },
+          "surface": {
+            "x": 202.709,
+            "y": 238.552
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 31,
+          "tipCentre": {
+            "x": 202.178,
+            "y": 237.659
+          },
+          "surface": {
+            "x": 202.436,
+            "y": 238.625
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 32,
+          "tipCentre": {
+            "x": 201.905,
+            "y": 237.732
+          },
+          "surface": {
+            "x": 202.163,
+            "y": 238.698
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 33,
+          "tipCentre": {
+            "x": 201.632,
+            "y": 237.805
+          },
+          "surface": {
+            "x": 201.89,
+            "y": 238.771
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 34,
+          "tipCentre": {
+            "x": 201.359,
+            "y": 237.878
+          },
+          "surface": {
+            "x": 201.617,
+            "y": 238.844
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 35,
+          "tipCentre": {
+            "x": 201.086,
+            "y": 237.951
+          },
+          "surface": {
+            "x": 201.344,
+            "y": 238.917
+          },
+          "normal": {
+            "x": 0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 36,
+          "tipCentre": {
+            "x": 200.813,
+            "y": 238.024
+          },
+          "surface": {
+            "x": 201.127,
+            "y": 238.973
+          },
+          "normal": {
+            "x": 0.314,
+            "y": 0.949
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 37,
+          "tipCentre": {
+            "x": 199.604,
+            "y": 238.468
+          },
+          "surface": {
+            "x": 199.922,
+            "y": 239.416
+          },
+          "normal": {
+            "x": 0.318,
+            "y": 0.948
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 38,
+          "tipCentre": {
+            "x": 198.653,
+            "y": 238.745
+          },
+          "surface": {
+            "x": 198.939,
+            "y": 239.703
+          },
+          "normal": {
+            "x": 0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 39,
+          "tipCentre": {
+            "x": 197.702,
+            "y": 239.036
+          },
+          "surface": {
+            "x": 198.001,
+            "y": 239.99
+          },
+          "normal": {
+            "x": 0.299,
+            "y": 0.954
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 40,
+          "tipCentre": {
+            "x": 196.755,
+            "y": 239.34
+          },
+          "surface": {
+            "x": 196.963,
+            "y": 240.318
+          },
+          "normal": {
+            "x": 0.208,
+            "y": 0.978
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 41,
+          "tipCentre": {
+            "x": 195.742,
+            "y": 239.454
+          },
+          "surface": {
+            "x": 195.841,
+            "y": 240.449
+          },
+          "normal": {
+            "x": 0.099,
+            "y": 0.995
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 42,
+          "tipCentre": {
+            "x": 194.715,
+            "y": 239.543
+          },
+          "surface": {
+            "x": 194.859,
+            "y": 240.533
+          },
+          "normal": {
+            "x": 0.144,
+            "y": 0.99
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 43,
+          "tipCentre": {
+            "x": 193.704,
+            "y": 239.751
+          },
+          "surface": {
+            "x": 193.885,
+            "y": 240.734
+          },
+          "normal": {
+            "x": 0.181,
+            "y": 0.983
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 44,
+          "tipCentre": {
+            "x": 192.701,
+            "y": 239.914
+          },
+          "surface": {
+            "x": 192.852,
+            "y": 240.903
+          },
+          "normal": {
+            "x": 0.151,
+            "y": 0.989
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 45,
+          "tipCentre": {
+            "x": 191.703,
+            "y": 240.056
+          },
+          "surface": {
+            "x": 191.85,
+            "y": 241.045
+          },
+          "normal": {
+            "x": 0.147,
+            "y": 0.989
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 46,
+          "tipCentre": {
+            "x": 190.721,
+            "y": 240.209
+          },
+          "surface": {
+            "x": 190.779,
+            "y": 241.207
+          },
+          "normal": {
+            "x": 0.058,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 47,
+          "tipCentre": {
+            "x": 189.704,
+            "y": 240.173
+          },
+          "surface": {
+            "x": 189.646,
+            "y": 241.171
+          },
+          "normal": {
+            "x": -0.058,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 48,
+          "tipCentre": {
+            "x": 188.668,
+            "y": 240.09
+          },
+          "surface": {
+            "x": 188.651,
+            "y": 241.09
+          },
+          "normal": {
+            "x": -0.017,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 49,
+          "tipCentre": {
+            "x": 187.642,
+            "y": 240.138
+          },
+          "surface": {
+            "x": 187.667,
+            "y": 241.138
+          },
+          "normal": {
+            "x": 0.025,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 50,
+          "tipCentre": {
+            "x": 186.626,
+            "y": 240.142
+          },
+          "surface": {
+            "x": 186.62,
+            "y": 241.142
+          },
+          "normal": {
+            "x": -0.006,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 51,
+          "tipCentre": {
+            "x": 185.617,
+            "y": 240.125
+          },
+          "surface": {
+            "x": 185.607,
+            "y": 241.125
+          },
+          "normal": {
+            "x": -0.01,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 52,
+          "tipCentre": {
+            "x": 184.622,
+            "y": 240.121
+          },
+          "surface": {
+            "x": 184.623,
+            "y": 241.121
+          },
+          "normal": {
+            "x": 0.001,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 53,
+          "tipCentre": {
+            "x": 183.626,
+            "y": 240.126
+          },
+          "surface": {
+            "x": 183.626,
+            "y": 241.126
+          },
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 54,
+          "tipCentre": {
+            "x": 182.622,
+            "y": 240.122
+          },
+          "surface": {
+            "x": 182.618,
+            "y": 241.122
+          },
+          "normal": {
+            "x": -0.004,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 55,
+          "tipCentre": {
+            "x": 181.622,
+            "y": 240.118
+          },
+          "surface": {
+            "x": 181.618,
+            "y": 241.118
+          },
+          "normal": {
+            "x": -0.004,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 56,
+          "tipCentre": {
+            "x": 180.622,
+            "y": 240.114
+          },
+          "surface": {
+            "x": 180.619,
+            "y": 241.114
+          },
+          "normal": {
+            "x": -0.003,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 57,
+          "tipCentre": {
+            "x": 179.623,
+            "y": 240.112
+          },
+          "surface": {
+            "x": 179.62,
+            "y": 241.112
+          },
+          "normal": {
+            "x": -0.003,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 58,
+          "tipCentre": {
+            "x": 178.622,
+            "y": 240.108
+          },
+          "surface": {
+            "x": 178.618,
+            "y": 241.108
+          },
+          "normal": {
+            "x": -0.004,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 59,
+          "tipCentre": {
+            "x": 177.623,
+            "y": 240.105
+          },
+          "surface": {
+            "x": 177.62,
+            "y": 241.105
+          },
+          "normal": {
+            "x": -0.003,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 60,
+          "tipCentre": {
+            "x": 176.623,
+            "y": 240.102
+          },
+          "surface": {
+            "x": 176.62,
+            "y": 241.102
+          },
+          "normal": {
+            "x": -0.003,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 61,
+          "tipCentre": {
+            "x": 175.623,
+            "y": 240.099
+          },
+          "surface": {
+            "x": 175.475,
+            "y": 241.088
+          },
+          "normal": {
+            "x": -0.148,
+            "y": 0.989
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 62,
+          "tipCentre": {
+            "x": 174.624,
+            "y": 239.696
+          },
+          "surface": {
+            "x": 174.109,
+            "y": 240.553
+          },
+          "normal": {
+            "x": -0.515,
+            "y": 0.857
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 63,
+          "tipCentre": {
+            "x": 175.356,
+            "y": 240.058
+          },
+          "surface": {
+            "x": 174.906,
+            "y": 240.951
+          },
+          "normal": {
+            "x": -0.45,
+            "y": 0.893
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 64,
+          "tipCentre": {
+            "x": 175.159,
+            "y": 240.023
+          },
+          "surface": {
+            "x": 174.715,
+            "y": 240.919
+          },
+          "normal": {
+            "x": -0.444,
+            "y": 0.896
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 65,
+          "tipCentre": {
+            "x": 174.962,
+            "y": 239.988
+          },
+          "surface": {
+            "x": 174.469,
+            "y": 240.858
+          },
+          "normal": {
+            "x": -0.493,
+            "y": 0.87
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 66,
+          "tipCentre": {
+            "x": 174.765,
+            "y": 239.953
+          },
+          "surface": {
+            "x": 174.253,
+            "y": 240.812
+          },
+          "normal": {
+            "x": -0.512,
+            "y": 0.859
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 67,
+          "tipCentre": {
+            "x": 174.639,
+            "y": 239.524
+          },
+          "surface": {
+            "x": 174.077,
+            "y": 240.351
+          },
+          "normal": {
+            "x": -0.562,
+            "y": 0.827
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 68,
+          "tipCentre": {
+            "x": 174.579,
+            "y": 239.678
+          },
+          "surface": {
+            "x": 174.017,
+            "y": 240.505
+          },
+          "normal": {
+            "x": -0.562,
+            "y": 0.827
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 69,
+          "tipCentre": {
+            "x": 174.391,
+            "y": 239.609
+          },
+          "surface": {
+            "x": 173.819,
+            "y": 240.429
+          },
+          "normal": {
+            "x": -0.572,
+            "y": 0.82
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 70,
+          "tipCentre": {
+            "x": 174.272,
+            "y": 239.353
+          },
+          "surface": {
+            "x": 173.717,
+            "y": 240.185
+          },
+          "normal": {
+            "x": -0.555,
+            "y": 0.832
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 71,
+          "tipCentre": {
+            "x": 174.084,
+            "y": 239.284
+          },
+          "surface": {
+            "x": 173.576,
+            "y": 240.145
+          },
+          "normal": {
+            "x": -0.508,
+            "y": 0.861
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 72,
+          "tipCentre": {
+            "x": 173.896,
+            "y": 239.215
+          },
+          "surface": {
+            "x": 173.521,
+            "y": 240.142
+          },
+          "normal": {
+            "x": -0.375,
+            "y": 0.927
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 73,
+          "tipCentre": {
+            "x": 173.708,
+            "y": 239.146
+          },
+          "surface": {
+            "x": 173.413,
+            "y": 240.101
+          },
+          "normal": {
+            "x": -0.295,
+            "y": 0.955
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 74,
+          "tipCentre": {
+            "x": 173.52,
+            "y": 239.077
+          },
+          "surface": {
+            "x": 173.387,
+            "y": 240.068
+          },
+          "normal": {
+            "x": -0.133,
+            "y": 0.991
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 75,
+          "tipCentre": {
+            "x": 173.332,
+            "y": 239.008
+          },
+          "surface": {
+            "x": 173.261,
+            "y": 240.005
+          },
+          "normal": {
+            "x": -0.071,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 76,
+          "tipCentre": {
+            "x": 173.075,
+            "y": 239.127
+          },
+          "surface": {
+            "x": 173.095,
+            "y": 240.127
+          },
+          "normal": {
+            "x": 0.02,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 77,
+          "tipCentre": {
+            "x": 172.887,
+            "y": 239.058
+          },
+          "surface": {
+            "x": 172.955,
+            "y": 240.056
+          },
+          "normal": {
+            "x": 0.068,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 78,
+          "tipCentre": {
+            "x": 172.63,
+            "y": 239.177
+          },
+          "surface": {
+            "x": 172.793,
+            "y": 240.164
+          },
+          "normal": {
+            "x": 0.163,
+            "y": 0.987
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 79,
+          "tipCentre": {
+            "x": 172.442,
+            "y": 239.108
+          },
+          "surface": {
+            "x": 172.682,
+            "y": 240.079
+          },
+          "normal": {
+            "x": 0.24,
+            "y": 0.971
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 80,
+          "tipCentre": {
+            "x": 172.185,
+            "y": 239.227
+          },
+          "surface": {
+            "x": 172.417,
+            "y": 240.2
+          },
+          "normal": {
+            "x": 0.232,
+            "y": 0.973
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 81,
+          "tipCentre": {
+            "x": 171.928,
+            "y": 239.346
+          },
+          "surface": {
+            "x": 172.268,
+            "y": 240.286
+          },
+          "normal": {
+            "x": 0.34,
+            "y": 0.94
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 82,
+          "tipCentre": {
+            "x": 171.671,
+            "y": 239.465
+          },
+          "surface": {
+            "x": 172.081,
+            "y": 240.377
+          },
+          "normal": {
+            "x": 0.41,
+            "y": 0.912
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 83,
+          "tipCentre": {
+            "x": 171.483,
+            "y": 239.396
+          },
+          "surface": {
+            "x": 171.861,
+            "y": 240.322
+          },
+          "normal": {
+            "x": 0.378,
+            "y": 0.926
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 84,
+          "tipCentre": {
+            "x": 171.157,
+            "y": 239.702
+          },
+          "surface": {
+            "x": 171.47,
+            "y": 240.652
+          },
+          "normal": {
+            "x": 0.313,
+            "y": 0.95
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 85,
+          "tipCentre": {
+            "x": 170.9,
+            "y": 239.821
+          },
+          "surface": {
+            "x": 171.185,
+            "y": 240.78
+          },
+          "normal": {
+            "x": 0.285,
+            "y": 0.959
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 86,
+          "tipCentre": {
+            "x": 170.712,
+            "y": 239.752
+          },
+          "surface": {
+            "x": 170.946,
+            "y": 240.724
+          },
+          "normal": {
+            "x": 0.234,
+            "y": 0.972
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 87,
+          "tipCentre": {
+            "x": 170.455,
+            "y": 239.871
+          },
+          "surface": {
+            "x": 170.589,
+            "y": 240.862
+          },
+          "normal": {
+            "x": 0.134,
+            "y": 0.991
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 88,
+          "tipCentre": {
+            "x": 170.267,
+            "y": 239.802
+          },
+          "surface": {
+            "x": 170.382,
+            "y": 240.795
+          },
+          "normal": {
+            "x": 0.115,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 89,
+          "tipCentre": {
+            "x": 170.01,
+            "y": 239.921
+          },
+          "surface": {
+            "x": 170.125,
+            "y": 240.914
+          },
+          "normal": {
+            "x": 0.115,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 90,
+          "tipCentre": {
+            "x": 169.822,
+            "y": 239.852
+          },
+          "surface": {
+            "x": 169.937,
+            "y": 240.845
+          },
+          "normal": {
+            "x": 0.115,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 91,
+          "tipCentre": {
+            "x": 169.565,
+            "y": 239.971
+          },
+          "surface": {
+            "x": 169.626,
+            "y": 240.969
+          },
+          "normal": {
+            "x": 0.061,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 92,
+          "tipCentre": {
+            "x": 169.377,
+            "y": 239.902
+          },
+          "surface": {
+            "x": 169.452,
+            "y": 240.899
+          },
+          "normal": {
+            "x": 0.075,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 93,
+          "tipCentre": {
+            "x": 169.12,
+            "y": 240.021
+          },
+          "surface": {
+            "x": 169.152,
+            "y": 241.02
+          },
+          "normal": {
+            "x": 0.032,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 94,
+          "tipCentre": {
+            "x": 168.932,
+            "y": 239.952
+          },
+          "surface": {
+            "x": 168.993,
+            "y": 240.95
+          },
+          "normal": {
+            "x": 0.061,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 95,
+          "tipCentre": {
+            "x": 168.744,
+            "y": 239.883
+          },
+          "surface": {
+            "x": 168.776,
+            "y": 240.882
+          },
+          "normal": {
+            "x": 0.032,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 96,
+          "tipCentre": {
+            "x": 168.487,
+            "y": 240.002
+          },
+          "surface": {
+            "x": 168.505,
+            "y": 241.002
+          },
+          "normal": {
+            "x": 0.018,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 97,
+          "tipCentre": {
+            "x": 168.299,
+            "y": 239.933
+          },
+          "surface": {
+            "x": 168.317,
+            "y": 240.933
+          },
+          "normal": {
+            "x": 0.018,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 98,
+          "tipCentre": {
+            "x": 168.042,
+            "y": 240.052
+          },
+          "surface": {
+            "x": 168.074,
+            "y": 241.051
+          },
+          "normal": {
+            "x": 0.032,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 99,
+          "tipCentre": {
+            "x": 167.854,
+            "y": 239.983
+          },
+          "surface": {
+            "x": 167.858,
+            "y": 240.983
+          },
+          "normal": {
+            "x": 0.004,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 100,
+          "tipCentre": {
+            "x": 167.666,
+            "y": 239.914
+          },
+          "surface": {
+            "x": 167.654,
+            "y": 240.914
+          },
+          "normal": {
+            "x": -0.012,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 101,
+          "tipCentre": {
+            "x": 167.409,
+            "y": 240.033
+          },
+          "surface": {
+            "x": 167.405,
+            "y": 241.033
+          },
+          "normal": {
+            "x": -0.004,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 102,
+          "tipCentre": {
+            "x": 167.221,
+            "y": 239.964
+          },
+          "surface": {
+            "x": 167.185,
+            "y": 240.963
+          },
+          "normal": {
+            "x": -0.036,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 103,
+          "tipCentre": {
+            "x": 167.033,
+            "y": 239.895
+          },
+          "surface": {
+            "x": 167.044,
+            "y": 240.895
+          },
+          "normal": {
+            "x": 0.011,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 104,
+          "tipCentre": {
+            "x": 166.776,
+            "y": 240.014
+          },
+          "surface": {
+            "x": 166.738,
+            "y": 241.013
+          },
+          "normal": {
+            "x": -0.038,
+            "y": 0.999
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 105,
+          "tipCentre": {
+            "x": 165.924,
+            "y": 239.882
+          },
+          "surface": {
+            "x": 165.859,
+            "y": 240.88
+          },
+          "normal": {
+            "x": -0.065,
+            "y": 0.998
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 106,
+          "tipCentre": {
+            "x": 164.91,
+            "y": 239.889
+          },
+          "surface": {
+            "x": 164.904,
+            "y": 240.889
+          },
+          "normal": {
+            "x": -0.006,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 107,
+          "tipCentre": {
+            "x": 163.899,
+            "y": 239.87
+          },
+          "surface": {
+            "x": 163.875,
+            "y": 240.87
+          },
+          "normal": {
+            "x": -0.024,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 108,
+          "tipCentre": {
+            "x": 162.895,
+            "y": 239.841
+          },
+          "surface": {
+            "x": 162.868,
+            "y": 240.841
+          },
+          "normal": {
+            "x": -0.027,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 109,
+          "tipCentre": {
+            "x": 161.897,
+            "y": 239.816
+          },
+          "surface": {
+            "x": 161.875,
+            "y": 240.816
+          },
+          "normal": {
+            "x": -0.022,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 110,
+          "tipCentre": {
+            "x": 160.9,
+            "y": 239.798
+          },
+          "surface": {
+            "x": 160.979,
+            "y": 240.795
+          },
+          "normal": {
+            "x": 0.079,
+            "y": 0.997
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 111,
+          "tipCentre": {
+            "x": 159.893,
+            "y": 239.974
+          },
+          "surface": {
+            "x": 159.89,
+            "y": 240.974
+          },
+          "normal": {
+            "x": -0.003,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 112,
+          "tipCentre": {
+            "x": 158.906,
+            "y": 239.791
+          },
+          "surface": {
+            "x": 158.818,
+            "y": 240.787
+          },
+          "normal": {
+            "x": -0.088,
+            "y": 0.996
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 113,
+          "tipCentre": {
+            "x": 157.901,
+            "y": 239.797
+          },
+          "surface": {
+            "x": 157.902,
+            "y": 240.797
+          },
+          "normal": {
+            "x": 0.001,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 114,
+          "tipCentre": {
+            "x": 156.897,
+            "y": 239.793
+          },
+          "surface": {
+            "x": 156.886,
+            "y": 240.793
+          },
+          "normal": {
+            "x": -0.011,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 115,
+          "tipCentre": {
+            "x": 155.891,
+            "y": 239.774
+          },
+          "surface": {
+            "x": 155.862,
+            "y": 240.774
+          },
+          "normal": {
+            "x": -0.029,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 116,
+          "tipCentre": {
+            "x": 154.884,
+            "y": 239.734
+          },
+          "surface": {
+            "x": 154.857,
+            "y": 240.734
+          },
+          "normal": {
+            "x": -0.027,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 117,
+          "tipCentre": {
+            "x": 153.894,
+            "y": 239.72
+          },
+          "surface": {
+            "x": 153.876,
+            "y": 240.72
+          },
+          "normal": {
+            "x": -0.018,
+            "y": 1
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 118,
+          "tipCentre": {
+            "x": 152.892,
+            "y": 239.699
+          },
+          "surface": {
+            "x": 152.662,
+            "y": 240.672
+          },
+          "normal": {
+            "x": -0.23,
+            "y": 0.973
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 119,
+          "tipCentre": {
+            "x": 151.9,
+            "y": 239.275
+          },
+          "surface": {
+            "x": 151.583,
+            "y": 240.223
+          },
+          "normal": {
+            "x": -0.317,
+            "y": 0.948
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 120,
+          "tipCentre": {
+            "x": 152.625,
+            "y": 239.652
+          },
+          "surface": {
+            "x": 152.202,
+            "y": 240.558
+          },
+          "normal": {
+            "x": -0.423,
+            "y": 0.906
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 121,
+          "tipCentre": {
+            "x": 152.429,
+            "y": 239.613
+          },
+          "surface": {
+            "x": 152.033,
+            "y": 240.531
+          },
+          "normal": {
+            "x": -0.396,
+            "y": 0.918
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 122,
+          "tipCentre": {
+            "x": 152.273,
+            "y": 239.378
+          },
+          "surface": {
+            "x": 151.934,
+            "y": 240.319
+          },
+          "normal": {
+            "x": -0.339,
+            "y": 0.941
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 123,
+          "tipCentre": {
+            "x": 152.077,
+            "y": 239.339
+          },
+          "surface": {
+            "x": 151.76,
+            "y": 240.287
+          },
+          "normal": {
+            "x": -0.317,
+            "y": 0.948
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 124,
+          "tipCentre": {
+            "x": 151.881,
+            "y": 239.3
+          },
+          "surface": {
+            "x": 151.572,
+            "y": 240.251
+          },
+          "normal": {
+            "x": -0.309,
+            "y": 0.951
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 125,
+          "tipCentre": {
+            "x": 151.685,
+            "y": 239.261
+          },
+          "surface": {
+            "x": 151.49,
+            "y": 240.242
+          },
+          "normal": {
+            "x": -0.195,
+            "y": 0.981
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 126,
+          "tipCentre": {
+            "x": 151.489,
+            "y": 239.222
+          },
+          "surface": {
+            "x": 151.367,
+            "y": 240.215
+          },
+          "normal": {
+            "x": -0.122,
+            "y": 0.993
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 127,
+          "tipCentre": {
+            "x": 151.293,
+            "y": 239.183
+          },
+          "surface": {
+            "x": 151.144,
+            "y": 240.172
+          },
+          "normal": {
+            "x": -0.149,
+            "y": 0.989
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 128,
+          "tipCentre": {
+            "x": 151.097,
+            "y": 239.144
+          },
+          "surface": {
+            "x": 150.93,
+            "y": 240.13
+          },
+          "normal": {
+            "x": -0.167,
+            "y": 0.986
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 129,
+          "tipCentre": {
+            "x": 150.862,
+            "y": 239.302
+          },
+          "surface": {
+            "x": 150.684,
+            "y": 240.286
+          },
+          "normal": {
+            "x": -0.178,
+            "y": 0.984
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 130,
+          "tipCentre": {
+            "x": 150.666,
+            "y": 239.263
+          },
+          "surface": {
+            "x": 150.455,
+            "y": 240.24
+          },
+          "normal": {
+            "x": -0.211,
+            "y": 0.977
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 131,
+          "tipCentre": {
+            "x": 150.51,
+            "y": 239.028
+          },
+          "surface": {
+            "x": 150.288,
+            "y": 240.003
+          },
+          "normal": {
+            "x": -0.222,
+            "y": 0.975
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 132,
+          "tipCentre": {
+            "x": 150.314,
+            "y": 238.989
+          },
+          "surface": {
+            "x": 150.074,
+            "y": 239.96
+          },
+          "normal": {
+            "x": -0.24,
+            "y": 0.971
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 133,
+          "tipCentre": {
+            "x": 150.118,
+            "y": 238.95
+          },
+          "surface": {
+            "x": 149.86,
+            "y": 239.916
+          },
+          "normal": {
+            "x": -0.258,
+            "y": 0.966
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 134,
+          "tipCentre": {
+            "x": 149.922,
+            "y": 238.911
+          },
+          "surface": {
+            "x": 149.673,
+            "y": 239.88
+          },
+          "normal": {
+            "x": -0.249,
+            "y": 0.969
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 135,
+          "tipCentre": {
+            "x": 149.726,
+            "y": 238.872
+          },
+          "surface": {
+            "x": 149.531,
+            "y": 239.853
+          },
+          "normal": {
+            "x": -0.195,
+            "y": 0.981
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 136,
+          "tipCentre": {
+            "x": 149.53,
+            "y": 238.833
+          },
+          "surface": {
+            "x": 149.281,
+            "y": 239.802
+          },
+          "normal": {
+            "x": -0.249,
+            "y": 0.969
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 137,
+          "tipCentre": {
+            "x": 149.334,
+            "y": 238.794
+          },
+          "surface": {
+            "x": 149.073,
+            "y": 239.759
+          },
+          "normal": {
+            "x": -0.261,
+            "y": 0.965
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 138,
+          "tipCentre": {
+            "x": 149.138,
+            "y": 238.755
+          },
+          "surface": {
+            "x": 148.861,
+            "y": 239.716
+          },
+          "normal": {
+            "x": -0.277,
+            "y": 0.961
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 139,
+          "tipCentre": {
+            "x": 148.942,
+            "y": 238.716
+          },
+          "surface": {
+            "x": 148.641,
+            "y": 239.67
+          },
+          "normal": {
+            "x": -0.301,
+            "y": 0.954
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 140,
+          "tipCentre": {
+            "x": 148.786,
+            "y": 238.481
+          },
+          "surface": {
+            "x": 148.448,
+            "y": 239.422
+          },
+          "normal": {
+            "x": -0.338,
+            "y": 0.941
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 141,
+          "tipCentre": {
+            "x": 147.801,
+            "y": 238.253
+          },
+          "surface": {
+            "x": 147.552,
+            "y": 239.222
+          },
+          "normal": {
+            "x": -0.249,
+            "y": 0.969
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 142,
+          "tipCentre": {
+            "x": 146.82,
+            "y": 237.976
+          },
+          "surface": {
+            "x": 146.542,
+            "y": 238.937
+          },
+          "normal": {
+            "x": -0.278,
+            "y": 0.961
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 143,
+          "tipCentre": {
+            "x": 145.856,
+            "y": 237.691
+          },
+          "surface": {
+            "x": 145.562,
+            "y": 238.647
+          },
+          "normal": {
+            "x": -0.294,
+            "y": 0.956
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 144,
+          "tipCentre": {
+            "x": 144.895,
+            "y": 237.384
+          },
+          "surface": {
+            "x": 144.606,
+            "y": 238.341
+          },
+          "normal": {
+            "x": -0.289,
+            "y": 0.957
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 145,
+          "tipCentre": {
+            "x": 143.946,
+            "y": 237.115
+          },
+          "surface": {
+            "x": 143.667,
+            "y": 238.075
+          },
+          "normal": {
+            "x": -0.279,
+            "y": 0.96
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 146,
+          "tipCentre": {
+            "x": 142.983,
+            "y": 236.828
+          },
+          "surface": {
+            "x": 142.697,
+            "y": 237.786
+          },
+          "normal": {
+            "x": -0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 147,
+          "tipCentre": {
+            "x": 142.024,
+            "y": 236.541
+          },
+          "surface": {
+            "x": 141.737,
+            "y": 237.499
+          },
+          "normal": {
+            "x": -0.287,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 148,
+          "tipCentre": {
+            "x": 141.067,
+            "y": 236.255
+          },
+          "surface": {
+            "x": 140.781,
+            "y": 237.213
+          },
+          "normal": {
+            "x": -0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 149,
+          "tipCentre": {
+            "x": 140.109,
+            "y": 235.969
+          },
+          "surface": {
+            "x": 139.823,
+            "y": 236.927
+          },
+          "normal": {
+            "x": -0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 150,
+          "tipCentre": {
+            "x": 139.151,
+            "y": 235.683
+          },
+          "surface": {
+            "x": 138.865,
+            "y": 236.641
+          },
+          "normal": {
+            "x": -0.286,
+            "y": 0.958
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 151,
+          "tipCentre": {
+            "x": 138.193,
+            "y": 235.397
+          },
+          "surface": {
+            "x": 137.655,
+            "y": 236.24
+          },
+          "normal": {
+            "x": -0.538,
+            "y": 0.843
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 152,
+          "tipCentre": {
+            "x": 137.924,
+            "y": 234.9
+          },
+          "surface": {
+            "x": 137.239,
+            "y": 235.629
+          },
+          "normal": {
+            "x": -0.685,
+            "y": 0.729
+          },
+          "confirmed": true,
+          "spreadMm": 0
+        },
+        {
+          "index": 153,
+          "tipCentre": {
+            "x": 138.038,
+            "y": 235.103
+          },
+          "surface": {
+            "x": 137.32,
+            "y": 235.799
+          },
+          "normal": {
+            "x": -0.718,
+            "y": 0.696
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 154,
+          "tipCentre": {
+            "x": 137.859,
+            "y": 235.013
+          },
+          "surface": {
+            "x": 137.174,
+            "y": 235.742
+          },
+          "normal": {
+            "x": -0.685,
+            "y": 0.729
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 155,
+          "tipCentre": {
+            "x": 137.68,
+            "y": 234.923
+          },
+          "surface": {
+            "x": 136.972,
+            "y": 235.63
+          },
+          "normal": {
+            "x": -0.708,
+            "y": 0.707
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 156,
+          "tipCentre": {
+            "x": 137.59,
+            "y": 234.654
+          },
+          "surface": {
+            "x": 136.886,
+            "y": 235.364
+          },
+          "normal": {
+            "x": -0.704,
+            "y": 0.71
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 157,
+          "tipCentre": {
+            "x": 137.411,
+            "y": 234.564
+          },
+          "surface": {
+            "x": 136.738,
+            "y": 235.303
+          },
+          "normal": {
+            "x": -0.673,
+            "y": 0.739
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 158,
+          "tipCentre": {
+            "x": 137.232,
+            "y": 234.474
+          },
+          "surface": {
+            "x": 136.512,
+            "y": 235.168
+          },
+          "normal": {
+            "x": -0.72,
+            "y": 0.694
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 159,
+          "tipCentre": {
+            "x": 137.142,
+            "y": 234.205
+          },
+          "surface": {
+            "x": 136.422,
+            "y": 234.899
+          },
+          "normal": {
+            "x": -0.72,
+            "y": 0.694
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 160,
+          "tipCentre": {
+            "x": 136.963,
+            "y": 234.115
+          },
+          "surface": {
+            "x": 136.232,
+            "y": 234.797
+          },
+          "normal": {
+            "x": -0.731,
+            "y": 0.682
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 161,
+          "tipCentre": {
+            "x": 136.784,
+            "y": 234.025
+          },
+          "surface": {
+            "x": 136.034,
+            "y": 234.686
+          },
+          "normal": {
+            "x": -0.75,
+            "y": 0.661
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 162,
+          "tipCentre": {
+            "x": 136.694,
+            "y": 233.756
+          },
+          "surface": {
+            "x": 135.916,
+            "y": 234.385
+          },
+          "normal": {
+            "x": -0.778,
+            "y": 0.629
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 163,
+          "tipCentre": {
+            "x": 136.515,
+            "y": 233.666
+          },
+          "surface": {
+            "x": 135.746,
+            "y": 234.305
+          },
+          "normal": {
+            "x": -0.769,
+            "y": 0.639
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 164,
+          "tipCentre": {
+            "x": 136.425,
+            "y": 233.397
+          },
+          "surface": {
+            "x": 135.623,
+            "y": 233.994
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 165,
+          "tipCentre": {
+            "x": 136.246,
+            "y": 233.307
+          },
+          "surface": {
+            "x": 135.444,
+            "y": 233.904
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 166,
+          "tipCentre": {
+            "x": 136.156,
+            "y": 233.038
+          },
+          "surface": {
+            "x": 135.354,
+            "y": 233.635
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 167,
+          "tipCentre": {
+            "x": 135.977,
+            "y": 232.948
+          },
+          "surface": {
+            "x": 135.175,
+            "y": 233.545
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 168,
+          "tipCentre": {
+            "x": 135.887,
+            "y": 232.679
+          },
+          "surface": {
+            "x": 135.085,
+            "y": 233.276
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 169,
+          "tipCentre": {
+            "x": 135.708,
+            "y": 232.589
+          },
+          "surface": {
+            "x": 134.906,
+            "y": 233.186
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 170,
+          "tipCentre": {
+            "x": 135.618,
+            "y": 232.32
+          },
+          "surface": {
+            "x": 134.816,
+            "y": 232.917
+          },
+          "normal": {
+            "x": -0.802,
+            "y": 0.597
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 171,
+          "tipCentre": {
+            "x": 135.439,
+            "y": 232.23
+          },
+          "surface": {
+            "x": 134.626,
+            "y": 232.812
+          },
+          "normal": {
+            "x": -0.813,
+            "y": 0.582
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 172,
+          "tipCentre": {
+            "x": 135.349,
+            "y": 231.961
+          },
+          "surface": {
+            "x": 134.546,
+            "y": 232.557
+          },
+          "normal": {
+            "x": -0.803,
+            "y": 0.596
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 173,
+          "tipCentre": {
+            "x": 135.17,
+            "y": 231.871
+          },
+          "surface": {
+            "x": 134.346,
+            "y": 232.438
+          },
+          "normal": {
+            "x": -0.824,
+            "y": 0.567
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 174,
+          "tipCentre": {
+            "x": 135.08,
+            "y": 231.602
+          },
+          "surface": {
+            "x": 134.291,
+            "y": 232.216
+          },
+          "normal": {
+            "x": -0.789,
+            "y": 0.614
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 175,
+          "tipCentre": {
+            "x": 134.321,
+            "y": 230.714
+          },
+          "surface": {
+            "x": 133.542,
+            "y": 231.341
+          },
+          "normal": {
+            "x": -0.779,
+            "y": 0.627
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 176,
+          "tipCentre": {
+            "x": 133.714,
+            "y": 229.903
+          },
+          "surface": {
+            "x": 132.915,
+            "y": 230.504
+          },
+          "normal": {
+            "x": -0.799,
+            "y": 0.601
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 177,
+          "tipCentre": {
+            "x": 133.112,
+            "y": 229.106
+          },
+          "surface": {
+            "x": 132.316,
+            "y": 229.711
+          },
+          "normal": {
+            "x": -0.796,
+            "y": 0.605
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 178,
+          "tipCentre": {
+            "x": 132.506,
+            "y": 228.313
+          },
+          "surface": {
+            "x": 131.714,
+            "y": 228.924
+          },
+          "normal": {
+            "x": -0.792,
+            "y": 0.611
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 179,
+          "tipCentre": {
+            "x": 131.894,
+            "y": 227.526
+          },
+          "surface": {
+            "x": 131.101,
+            "y": 228.135
+          },
+          "normal": {
+            "x": -0.793,
+            "y": 0.609
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 180,
+          "tipCentre": {
+            "x": 131.286,
+            "y": 226.726
+          },
+          "surface": {
+            "x": 130.49,
+            "y": 227.332
+          },
+          "normal": {
+            "x": -0.796,
+            "y": 0.606
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 181,
+          "tipCentre": {
+            "x": 130.68,
+            "y": 225.931
+          },
+          "surface": {
+            "x": 129.886,
+            "y": 226.538
+          },
+          "normal": {
+            "x": -0.794,
+            "y": 0.607
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 182,
+          "tipCentre": {
+            "x": 130.072,
+            "y": 225.138
+          },
+          "surface": {
+            "x": 129.278,
+            "y": 225.746
+          },
+          "normal": {
+            "x": -0.794,
+            "y": 0.608
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 183,
+          "tipCentre": {
+            "x": 129.464,
+            "y": 224.344
+          },
+          "surface": {
+            "x": 128.56,
+            "y": 224.772
+          },
+          "normal": {
+            "x": -0.904,
+            "y": 0.428
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 184,
+          "tipCentre": {
+            "x": 129.175,
+            "y": 223.306
+          },
+          "surface": {
+            "x": 128.177,
+            "y": 223.361
+          },
+          "normal": {
+            "x": -0.998,
+            "y": 0.055
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 185,
+          "tipCentre": {
+            "x": 129.335,
+            "y": 224.107
+          },
+          "surface": {
+            "x": 128.346,
+            "y": 224.257
+          },
+          "normal": {
+            "x": -0.989,
+            "y": 0.15
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 186,
+          "tipCentre": {
+            "x": 129.243,
+            "y": 223.929
+          },
+          "surface": {
+            "x": 128.252,
+            "y": 224.066
+          },
+          "normal": {
+            "x": -0.991,
+            "y": 0.137
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 187,
+          "tipCentre": {
+            "x": 129.328,
+            "y": 223.659
+          },
+          "surface": {
+            "x": 128.332,
+            "y": 223.745
+          },
+          "normal": {
+            "x": -0.996,
+            "y": 0.086
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 188,
+          "tipCentre": {
+            "x": 129.236,
+            "y": 223.481
+          },
+          "surface": {
+            "x": 128.239,
+            "y": 223.564
+          },
+          "normal": {
+            "x": -0.997,
+            "y": 0.083
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 189,
+          "tipCentre": {
+            "x": 129.321,
+            "y": 223.211
+          },
+          "surface": {
+            "x": 128.321,
+            "y": 223.221
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.01
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 190,
+          "tipCentre": {
+            "x": 129.229,
+            "y": 223.033
+          },
+          "surface": {
+            "x": 128.229,
+            "y": 223.026
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.007
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 191,
+          "tipCentre": {
+            "x": 129.314,
+            "y": 222.763
+          },
+          "surface": {
+            "x": 128.314,
+            "y": 222.736
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.027
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 192,
+          "tipCentre": {
+            "x": 129.222,
+            "y": 222.585
+          },
+          "surface": {
+            "x": 128.223,
+            "y": 222.532
+          },
+          "normal": {
+            "x": -0.999,
+            "y": -0.053
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 193,
+          "tipCentre": {
+            "x": 129.307,
+            "y": 222.315
+          },
+          "surface": {
+            "x": 128.308,
+            "y": 222.275
+          },
+          "normal": {
+            "x": -0.999,
+            "y": -0.04
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 194,
+          "tipCentre": {
+            "x": 129.392,
+            "y": 222.045
+          },
+          "surface": {
+            "x": 128.393,
+            "y": 221.992
+          },
+          "normal": {
+            "x": -0.999,
+            "y": -0.053
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 195,
+          "tipCentre": {
+            "x": 129.3,
+            "y": 221.867
+          },
+          "surface": {
+            "x": 128.3,
+            "y": 221.84
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.027
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 196,
+          "tipCentre": {
+            "x": 129.385,
+            "y": 221.597
+          },
+          "surface": {
+            "x": 128.385,
+            "y": 221.59
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.007
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 197,
+          "tipCentre": {
+            "x": 129.293,
+            "y": 221.419
+          },
+          "surface": {
+            "x": 128.293,
+            "y": 221.432
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.013
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 198,
+          "tipCentre": {
+            "x": 129.378,
+            "y": 221.149
+          },
+          "surface": {
+            "x": 128.378,
+            "y": 221.162
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.013
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 199,
+          "tipCentre": {
+            "x": 129.286,
+            "y": 220.971
+          },
+          "surface": {
+            "x": 128.286,
+            "y": 220.984
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.013
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 200,
+          "tipCentre": {
+            "x": 129.371,
+            "y": 220.701
+          },
+          "surface": {
+            "x": 128.371,
+            "y": 220.732
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.031
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 201,
+          "tipCentre": {
+            "x": 129.279,
+            "y": 220.523
+          },
+          "surface": {
+            "x": 128.279,
+            "y": 220.534
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.011
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 202,
+          "tipCentre": {
+            "x": 129.364,
+            "y": 220.253
+          },
+          "surface": {
+            "x": 128.365,
+            "y": 220.297
+          },
+          "normal": {
+            "x": -0.999,
+            "y": 0.044
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 203,
+          "tipCentre": {
+            "x": 129.272,
+            "y": 220.075
+          },
+          "surface": {
+            "x": 128.274,
+            "y": 220.011
+          },
+          "normal": {
+            "x": -0.998,
+            "y": -0.064
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 204,
+          "tipCentre": {
+            "x": 129.444,
+            "y": 218.888
+          },
+          "surface": {
+            "x": 128.448,
+            "y": 218.795
+          },
+          "normal": {
+            "x": -0.996,
+            "y": -0.093
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 205,
+          "tipCentre": {
+            "x": 129.473,
+            "y": 217.883
+          },
+          "surface": {
+            "x": 128.473,
+            "y": 217.854
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.029
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 206,
+          "tipCentre": {
+            "x": 129.502,
+            "y": 216.883
+          },
+          "surface": {
+            "x": 128.504,
+            "y": 216.941
+          },
+          "normal": {
+            "x": -0.998,
+            "y": 0.058
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 207,
+          "tipCentre": {
+            "x": 129.356,
+            "y": 215.864
+          },
+          "surface": {
+            "x": 128.358,
+            "y": 215.926
+          },
+          "normal": {
+            "x": -0.998,
+            "y": 0.062
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 208,
+          "tipCentre": {
+            "x": 129.379,
+            "y": 214.876
+          },
+          "surface": {
+            "x": 128.379,
+            "y": 214.877
+          },
+          "normal": {
+            "x": -1,
+            "y": 0.001
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 209,
+          "tipCentre": {
+            "x": 129.354,
+            "y": 213.895
+          },
+          "surface": {
+            "x": 128.357,
+            "y": 213.819
+          },
+          "normal": {
+            "x": -0.997,
+            "y": -0.076
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 210,
+          "tipCentre": {
+            "x": 129.529,
+            "y": 212.89
+          },
+          "surface": {
+            "x": 128.533,
+            "y": 212.801
+          },
+          "normal": {
+            "x": -0.996,
+            "y": -0.089
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 211,
+          "tipCentre": {
+            "x": 129.534,
+            "y": 211.878
+          },
+          "surface": {
+            "x": 128.534,
+            "y": 211.85
+          },
+          "normal": {
+            "x": -1,
+            "y": -0.028
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 212,
+          "tipCentre": {
+            "x": 129.585,
+            "y": 210.861
+          },
+          "surface": {
+            "x": 128.614,
+            "y": 210.622
+          },
+          "normal": {
+            "x": -0.971,
+            "y": -0.239
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 213,
+          "tipCentre": {
+            "x": 130.044,
+            "y": 209.883
+          },
+          "surface": {
+            "x": 129.169,
+            "y": 209.4
+          },
+          "normal": {
+            "x": -0.875,
+            "y": -0.483
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 214,
+          "tipCentre": {
+            "x": 129.447,
+            "y": 210.547
+          },
+          "surface": {
+            "x": 128.59,
+            "y": 210.032
+          },
+          "normal": {
+            "x": -0.857,
+            "y": -0.515
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 215,
+          "tipCentre": {
+            "x": 129.687,
+            "y": 210.398
+          },
+          "surface": {
+            "x": 128.816,
+            "y": 209.906
+          },
+          "normal": {
+            "x": -0.871,
+            "y": -0.492
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 216,
+          "tipCentre": {
+            "x": 129.733,
+            "y": 210.203
+          },
+          "surface": {
+            "x": 128.846,
+            "y": 209.741
+          },
+          "normal": {
+            "x": -0.887,
+            "y": -0.462
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 217,
+          "tipCentre": {
+            "x": 129.973,
+            "y": 210.054
+          },
+          "surface": {
+            "x": 129.098,
+            "y": 209.57
+          },
+          "normal": {
+            "x": -0.875,
+            "y": -0.484
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 218,
+          "tipCentre": {
+            "x": 130.019,
+            "y": 209.859
+          },
+          "surface": {
+            "x": 129.17,
+            "y": 209.331
+          },
+          "normal": {
+            "x": -0.849,
+            "y": -0.528
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 219,
+          "tipCentre": {
+            "x": 130.065,
+            "y": 209.664
+          },
+          "surface": {
+            "x": 129.216,
+            "y": 209.136
+          },
+          "normal": {
+            "x": -0.849,
+            "y": -0.528
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 220,
+          "tipCentre": {
+            "x": 130.111,
+            "y": 209.469
+          },
+          "surface": {
+            "x": 129.27,
+            "y": 208.929
+          },
+          "normal": {
+            "x": -0.841,
+            "y": -0.54
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 221,
+          "tipCentre": {
+            "x": 130.351,
+            "y": 209.32
+          },
+          "surface": {
+            "x": 129.527,
+            "y": 208.754
+          },
+          "normal": {
+            "x": -0.824,
+            "y": -0.566
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 222,
+          "tipCentre": {
+            "x": 130.397,
+            "y": 209.125
+          },
+          "surface": {
+            "x": 129.597,
+            "y": 208.526
+          },
+          "normal": {
+            "x": -0.8,
+            "y": -0.599
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 223,
+          "tipCentre": {
+            "x": 130.637,
+            "y": 208.976
+          },
+          "surface": {
+            "x": 129.837,
+            "y": 208.377
+          },
+          "normal": {
+            "x": -0.8,
+            "y": -0.599
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 224,
+          "tipCentre": {
+            "x": 130.683,
+            "y": 208.781
+          },
+          "surface": {
+            "x": 129.891,
+            "y": 208.17
+          },
+          "normal": {
+            "x": -0.792,
+            "y": -0.611
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 225,
+          "tipCentre": {
+            "x": 130.923,
+            "y": 208.632
+          },
+          "surface": {
+            "x": 130.105,
+            "y": 208.056
+          },
+          "normal": {
+            "x": -0.818,
+            "y": -0.576
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 226,
+          "tipCentre": {
+            "x": 130.969,
+            "y": 208.437
+          },
+          "surface": {
+            "x": 130.169,
+            "y": 207.838
+          },
+          "normal": {
+            "x": -0.8,
+            "y": -0.599
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 227,
+          "tipCentre": {
+            "x": 131.015,
+            "y": 208.242
+          },
+          "surface": {
+            "x": 130.197,
+            "y": 207.666
+          },
+          "normal": {
+            "x": -0.818,
+            "y": -0.576
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 228,
+          "tipCentre": {
+            "x": 131.255,
+            "y": 208.093
+          },
+          "surface": {
+            "x": 130.463,
+            "y": 207.482
+          },
+          "normal": {
+            "x": -0.792,
+            "y": -0.611
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 229,
+          "tipCentre": {
+            "x": 131.301,
+            "y": 207.898
+          },
+          "surface": {
+            "x": 130.501,
+            "y": 207.299
+          },
+          "normal": {
+            "x": -0.8,
+            "y": -0.599
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 230,
+          "tipCentre": {
+            "x": 131.541,
+            "y": 207.749
+          },
+          "surface": {
+            "x": 130.741,
+            "y": 207.15
+          },
+          "normal": {
+            "x": -0.8,
+            "y": -0.599
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 231,
+          "tipCentre": {
+            "x": 131.587,
+            "y": 207.554
+          },
+          "surface": {
+            "x": 130.791,
+            "y": 206.949
+          },
+          "normal": {
+            "x": -0.796,
+            "y": -0.605
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 232,
+          "tipCentre": {
+            "x": 131.827,
+            "y": 207.405
+          },
+          "surface": {
+            "x": 131.007,
+            "y": 206.832
+          },
+          "normal": {
+            "x": -0.82,
+            "y": -0.573
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 233,
+          "tipCentre": {
+            "x": 131.873,
+            "y": 207.21
+          },
+          "surface": {
+            "x": 131.059,
+            "y": 206.629
+          },
+          "normal": {
+            "x": -0.814,
+            "y": -0.581
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 234,
+          "tipCentre": {
+            "x": 131.919,
+            "y": 207.015
+          },
+          "surface": {
+            "x": 131.122,
+            "y": 206.41
+          },
+          "normal": {
+            "x": -0.797,
+            "y": -0.605
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 235,
+          "tipCentre": {
+            "x": 132.719,
+            "y": 206.174
+          },
+          "surface": {
+            "x": 131.958,
+            "y": 205.525
+          },
+          "normal": {
+            "x": -0.761,
+            "y": -0.649
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 236,
+          "tipCentre": {
+            "x": 133.323,
+            "y": 205.363
+          },
+          "surface": {
+            "x": 132.524,
+            "y": 204.761
+          },
+          "normal": {
+            "x": -0.799,
+            "y": -0.602
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 237,
+          "tipCentre": {
+            "x": 133.932,
+            "y": 204.564
+          },
+          "surface": {
+            "x": 133.14,
+            "y": 203.953
+          },
+          "normal": {
+            "x": -0.792,
+            "y": -0.611
+          },
+          "confirmed": false,
+          "spreadMm": null
+        },
+        {
+          "index": 238,
+          "tipCentre": {
+            "x": 134.55,
+            "y": 203.772
+          },
+          "surface": {
+            "x": 133.762,
+            "y": 203.157
+          },
+          "normal": {
+            "x": -0.788,
+            "y": -0.615
+          },
+          "confirmed": false,
+          "spreadMm": null
+        }
+      ]
+    }
+  }
+}

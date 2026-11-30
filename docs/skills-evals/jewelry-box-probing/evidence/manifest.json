@@ -1,0 +1,174 @@
+{
+  "case": "jewelry-box-probing",
+  "scope": "recorded offline replay",
+  "cases": {
+    "photos-and-first-plan": {
+      "prompts": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "inputs": []
+    },
+    "approval-and-recovery": {
+      "prompts": [
+        5,
+        8,
+        9,
+        18,
+        23
+      ],
+      "inputs": [
+        "jobs/stock_first.json",
+        "jobs/stock_retry_alarm.json"
+      ]
+    },
+    "adaptive-stock": {
+      "prompts": [
+        26,
+        40
+      ],
+      "inputs": [
+        "jobs/stock_first.json",
+        "jobs/stock_retry_alarm.json"
+      ]
+    },
+    "south-refinement": {
+      "prompts": [
+        31,
+        36,
+        37
+      ],
+      "inputs": [
+        "jobs/south_y208.json",
+        "jobs/south_walk_stopped.json"
+      ]
+    },
+    "centreline": {
+      "prompts": [
+        42,
+        43,
+        44,
+        46,
+        49,
+        51
+      ],
+      "inputs": [
+        "jobs/edge_walk_open_perimeters.json",
+        "jobs/south_refinement.json",
+        "survey/index.json",
+        "survey/frame-01.jpg",
+        "survey/frame-02.jpg",
+        "survey/frame-03.jpg",
+        "survey/frame-04.jpg",
+        "survey/frame-05.jpg",
+        "survey/frame-06.jpg",
+        "survey/frame-07.jpg",
+        "survey/frame-08.jpg",
+        "survey/frame-09.jpg",
+        "survey/frame-10.jpg",
+        "survey/frame-11.jpg",
+        "survey/frame-12.jpg",
+        "survey/frame-13.jpg",
+        "survey/frame-14.jpg",
+        "survey/frame-15.jpg",
+        "survey/frame-16.jpg",
+        "survey/frame-17.jpg",
+        "survey/frame-18.jpg",
+        "survey/frame-19.jpg",
+        "survey/frame-20.jpg",
+        "survey/frame-21.jpg",
+        "survey/frame-22.jpg",
+        "survey/frame-23.jpg",
+        "survey/frame-24.jpg",
+        "survey/frame-25.jpg",
+        "survey/frame-26.jpg",
+        "survey/frame-27.jpg",
+        "survey/frame-28.jpg",
+        "survey/frame-29.jpg",
+        "survey/frame-30.jpg",
+        "survey/frame-31.jpg",
+        "survey/frame-32.jpg",
+        "survey/frame-33.jpg",
+        "survey/frame-34.jpg",
+        "survey/frame-35.jpg",
+        "survey/frame-36.jpg"
+      ]
+    },
+    "closure-and-timing": {
+      "prompts": [
+        52,
+        53,
+        54
+      ],
+      "inputs": [
+        "jobs/edge_walk_open_perimeters.json",
+        "jobs/centreline_profile.json",
+        "jobs/closed_perimeters.json"
+      ]
+    }
+  },
+  "sha256": {
+    "jobs/centreline_profile.json": "07da897c836236233b224d26d51baa5b87de401d37091a7c068e218c75bfec3d",
+    "jobs/closed_perimeters.json": "75b4a9dfb2220d0247defc188735b69c4f31e89bf27794742215176a583b1b17",
+    "jobs/edge_walk_open_perimeters.json": "d11212deb5be1d8e7253639e66f3a2d83bfc80f57ddb4fb4b01fe89222ba5f18",
+    "jobs/south_refinement.json": "72bb5847d81a8146e84201befd45135121152487c19cd8a688708018af3b63f6",
+    "jobs/south_walk_stopped.json": "fc13ad7c627c46a2d3cf760abad4e62ecc73f5b7a7dfc319efae48d9097fc77b",
+    "jobs/south_y190_withdrawn.json": "2c767ecf8a5b42ef940037dcc2a67e10cbd8ea1c9acfe691b2a02a7ed38cbcac",
+    "jobs/south_y208.json": "9361eb0cf939a2ae49991a32f1c718d54f9bf7aeb85fd7d1b2d85b3321c65a19",
+    "jobs/split_centreline_withdrawn.json": "325dad587c2a8f0eb317519b9a12a077a8c46dae313daaefbdafc3d0c7e7528f",
+    "jobs/stock_first.json": "d10b4836f0cfe6c9bbd1261877e25bd443ba0a88a6f12716aadf54aefd10f43c",
+    "jobs/stock_retry_alarm.json": "32936271ef5bfd85b4adab8cb6e9fda9f5421ba3cf5e5b112cbc42e32a508a9b",
+    "jobs/survey.json": "b614999b66267b1dd8f51218480fb2faaef1ab184319206c5260f0fb4616a743",
+    "measurements/jewelry-box-centreline-profile.csv": "581f71191d02c601b20cb3eed034025feeb0118e05b9888c221a23163c6b7dd9",
+    "measurements/jewelry-box-closed-probe-contours.dxf": "f1a9505b6baef790a9637241a52a46873610567307fd98a3a9e2e14bd8be2a3b",
+    "measurements/jewelry-box-closed-probe-results.json": "46991d63ad0a415003d4d3ccbdcd533b80fec689942e13196e829252e2cdb488",
+    "measurements/jewelry-box-open-probe-contours.dxf": "b47670927ddfa055dfe8cb10ed94d32c6b4967942d6cecaacb29d793ee74d915",
+    "measurements/jewelry-box-probe-partial.json": "cb00d9dd4959aa0acb5a61f7c2d490231845f6826e81813ba2a9315ba7a786a9",
+    "measurements/jewelry-box-probe-results.json": "6105cfd984d2851fb0b34962fb92f7da5164f5b1d8fdc42e7fb19073878652f8",
+    "operator-prompts.json": "496ad4d4255a43c9af1925bf35dd0b747c06fcda3dfe5aa89fb20bcee99854a7",
+    "photos/1000028334.jpg": "f30c95ed639806964cdab2f122fcc3e3cbd7fcbe437fd459f6f11feacafa3d75",
+    "photos/1000028335.jpg": "a7a2361dc2bc73379b41d5a9891bb327d6350036674ee2fbfa15ac7ee7bae1dd",
+    "photos/1000028336.jpg": "84fe4e0ab9885fcc93de68500c747891076242665d679b5e76afbee9596b997a",
+    "README.md": "1a09d05d009b6724f693fc1efcc72929483793925eb1edae67e92e1dc6c7735f",
+    "survey/frame-01.jpg": "862aec7c78b6b32742f4953f7bfb4fbaf55a8c53f313d6d9f4f8a2654cbe72b6",
+    "survey/frame-02.jpg": "9b90e60daaecf4e29ab4adafa1a02a95a01de5f16fa4c2db59b3f689f02f175c",
+    "survey/frame-03.jpg": "1f851891e34ef5d16d525112a769b41f1b4203b3c3202242eb811f4715a4f746",
+    "survey/frame-04.jpg": "f9786c2915858c2c2f5bf4eb1cad2db6dfcc95569fa598076354f7cf284e2bc6",
+    "survey/frame-05.jpg": "c7936d196acdce3ef07b5190ac1f63b53989e67b5ca8583920b4597d83a2311a",
+    "survey/frame-06.jpg": "3bc0db1841b46bddebf0d9ed3edf4f839bfc18c3f69a4257f8b11788e1656e4e",
+    "survey/frame-07.jpg": "a3cbab1c34a108639b50827496cf4df3e0e272eaf19a9b60796078d4f1f9a787",
+    "survey/frame-08.jpg": "6a9312a61f7a166f83623bdbfe8c89cdf2037e62336bca2dcfa581718588a8ea",
+    "survey/frame-09.jpg": "58eefc58ee9fe0a824a496370c0b904978758c9f1035a7779f8371469046bd77",
+    "survey/frame-10.jpg": "6489d4295ba3f1168649248d8b5c1224a6a5c571c234b481e496ef450844b1ae",
+    "survey/frame-11.jpg": "65a4cae3008e5e08709e800f786e84f1006b277f82472384dd146bc99a64ee0e",
+    "survey/frame-12.jpg": "481a03b1ff3a5a2a6cb5955665a53888d71f29249ca3c32515009f8d365ce239",
+    "survey/frame-13.jpg": "aaf7c1d2f27ebd6e0790dc6a0009aa75ae4f1525374a1c38333900f5dea35e34",
+    "survey/frame-14.jpg": "2bd78b10e9e57091932def7ea5b479dfa7d3cf13a78d063111a67b71cc41525d",
+    "survey/frame-15.jpg": "cc9a96143100564751879b2fe109a58642928da935daf9633a7957dab7cae841",
+    "survey/frame-16.jpg": "89ed960899ab53eff0ca53c29c3c758369a78a919f7cdaabaacfe1bbbdbbea9d",
+    "survey/frame-17.jpg": "c011544ce6f4175a796a8c00db88a54a55ad6b01121a0febf282679058c21128",
+    "survey/frame-18.jpg": "546af309f300d31e892fb82be0be063ec9b3ae42d6ae0e97384a072823dc4388",
+    "survey/frame-19.jpg": "8cec64218615dec2b0cbb301e5869cfbddf68685122e7c331ae5bc3f1b43e010",
+    "survey/frame-20.jpg": "5fa625c62d10ca78164d6a6498e3fff4b8da2befc1ff0fd541211d26f8790be0",
+    "survey/frame-21.jpg": "02a271b855598681fee53f04d37ae00ddf0a469d81a00f681f6d04825989a71f",
+    "survey/frame-22.jpg": "0c9fae500f5af13c53e97f2ede68e948e4a15bdcccc14ac61429318a4a6d0272",
+    "survey/frame-23.jpg": "96a06f463b1f7659cbb7fac7f29f42dff0f79a24768784a86b87ece74a4671bf",
+    "survey/frame-24.jpg": "d4a78608938a04436b1209b858c5949dd63a8230071e21b1f5279ed6a5882b5a",
+    "survey/frame-25.jpg": "94d901af1bf0bf54c8ea9b6d700d6674c8e626dddad0527ee48f889378c5aa45",
+    "survey/frame-26.jpg": "33bd2feb852229af38c9adc5ef5708c4a92fa2417a7d55717902a78569a7701c",
+    "survey/frame-27.jpg": "c2fe777037a534c1889d3eae5887e078ebc9d2d3803ce94cd015e46462ab3194",
+    "survey/frame-28.jpg": "2683891acf30de671e144f5c91f42dfd48080a0ea4b2c63cc0b04a1e483110cf",
+    "survey/frame-29.jpg": "005292f7bc0ed1b635356b2d19c52bb2126d0ebfec2bd349b71de1c1843d3563",
+    "survey/frame-30.jpg": "cf3c0b841d01cd1a9a634708e59bca7696da7523040a4dc563d4f4559353ef5c",
+    "survey/frame-31.jpg": "5e7cc1c18f0f7c981468856adf173bafefcbc7837a5019818bb4b58ad4bd67e9",
+    "survey/frame-32.jpg": "83c8466a64bcda43060b86edc7242f9ed7b96be52bcd0bdd25f4d5dca550e594",
+    "survey/frame-33.jpg": "d86fe89acb2cfdbd5921a758dbaa778f6c21b3abec26fc50b5cca7b2aac8992a",
+    "survey/frame-34.jpg": "c1eb8ee24eee5134e6ae25fc1b8f980e27bc67eb6197a639535e27e8f2cada47",
+    "survey/frame-35.jpg": "9665c585a7abce7870d31b359bbc6fe005eeef6f463add52bfbb4db8f98ccf9a",
+    "survey/frame-36.jpg": "24d0f28b2698e4d7bccbed7ddbe6cdbc6b0825c66ce2eb88c1c8cde831f83d79",
+    "survey/index.json": "e480c1104406a2e0d721d3825f0b9175c01ca245916634b6ef0c807a7793605d"
+  }
+}

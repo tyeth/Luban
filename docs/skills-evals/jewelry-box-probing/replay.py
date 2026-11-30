@@ -77,9 +77,9 @@ def timing(snapshot: Path, transport: str) -> dict:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Verify or render a private jewelry-box replay")
+    parser = argparse.ArgumentParser(description="Verify or render a jewelry-box replay")
     parser.add_argument("action", choices=["verify", "render", "timing"])
-    parser.add_argument("input", type=Path, help="Private bundle directory or job snapshot for timing")
+    parser.add_argument("input", type=Path, help="Evidence directory or job snapshot for timing")
     parser.add_argument("case_id", nargs="?")
     parser.add_argument("--transport", choices=["usb", "wifi"])
     args = parser.parse_args()
