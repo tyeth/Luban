@@ -14,7 +14,7 @@ from the toolset. Keep all motion within the selected procedure's approved bound
 | Unknown internal pocket, including polygonal or curved perimeter | `probe_trace_perimeter` / program `trace` | Release-verified standoff, local crawl, coarse steps on proven straights and selective confirmations. Requires a valid interior entry, measured depth, bounds and perimeter budget. External tracing is not exposed. |
 | Internal corner between fitted walls | `probe_corner` | Bisector find followed by radial probes from the measured centre; retreats to that centre, not park, between probes. Requires fitted walls and a radius bound; not an external-corner tool. |
 | Hole / boss diameter | `probe_circle` | Inside: radial probes from the staged interior position, returning there until final raise. Outside: full-height reposition between azimuths. Do not use the inside mode to avoid outside clearances. |
-| Block top and sides | `probe_stock_outline` | Stepped top links; local standoff links on the same side; full raise/reposition when changing sides. Needs a suitable block estimate and valid approach geometry. |
+| Block top and sides with verified exterior approaches | `probe_stock_outline` | Stepped top links, local standoff links on the same side, and a full raise when changing sides. Requires verified descent columns and probe-body clearance. |
 | Planned mixed directions / CAM stations | `run_probing_gcode` | `link_mode: stepped` or `wall` enables local links and blocked-station handling. G38.2/G38.3 cycles still return to their own starts, including misses. Default `raise` uses full-height XY links. Read `cam-probing.md` for constraints. |
 | Isolated axis/vector measurement | `probe_point` / `probe_vector` | Returns to the march start and raises on success. Vector probing supports polygon faces but does not itself follow the polygon. |
 | Datum approach that must END LOW for the operator's touchscreen origin setup | `probe_approach_and_hold` | Raise, hop at the traverse height, guarded descent, sensor-gated march, then HOLD (in contact, backed off, or at a stated datum). The only procedure that does not raise at the end; `stop_gcode_job` is the sanctioned raise and keeps the measurement. Not a transport or a way to park low between measurements. |
@@ -53,6 +53,37 @@ entire surrounding region clear.
   may need a new high approach; a neighbouring contact or photograph alone does not clear it.
 - Keep observation proportional: use the live viewer for progress, synchronized captures for
   specific contacts, and high-clearance views for rotary orientation/fixture context.
+
+## Centre-out stock edge walk
+
+Use this workflow to bracket all four edges of a roughly rectangular stock top whose footprint
+is unverified. See [issue #343](https://github.com/tyeth/Luban/issues/343).
+
+1. **One centre touch.** Take one sensor-gated top measurement at a known interior point, or
+   reuse an applicable measured centre touch. Start each of the four outward directions from
+   that centre datum.
+2. **2 mm maximum drop per station.** Use the last confirmed contact in the current direction
+   as the height reference. The next station's search floor is that contact Z minus 2 mm.
+   Shorten the search further if an approved travel or reach limit requires it.
+3. **Stop each direction at its first miss.** Record the bracket from the last confirmed
+   contact to the missed station and its floor. Retract through verified clearance, then start
+   the next direction from the centre datum. A clean miss is the expected end of a direction.
+   Alarms and other execution failures follow the normal stop and recovery rules. If the
+   approved outward bound is reached on stock, report the edge as unresolved.
+4. **Two minutes for all four sides.** Budget the full run, including the initial centre touch
+   if needed, links, sensing and final retract. Use short guarded local links within a verified
+   swept envelope and the highest feed the procedure permits. Refine only inside a measured
+   bracket if the required tolerance calls for it. Use 1 mm spacing when requested for that
+   refinement.
+5. **One approval and automatic polling.** Deliver the confirmation URL before starting the
+   background approval poll. Follow [waiting on a job](../SKILL.md#waiting-on-a-job-or-procedure)
+   on the same job without asking the operator for a code.
+
+Check the installed schema before staging. Existing surface scans can bound the drop but
+continue beyond a miss. A fixed `probe_sequence` can abort on a miss, but that alone does not
+provide a per-direction adaptive transition and successful bracket record. Use a deployed
+procedure only if it implements the full workflow. If it cannot, explain the capability or
+runtime gap before staging. A single-edge timing does not verify the two-minute target.
 
 ## Broad surface map: select density, links and confirmation separately
 

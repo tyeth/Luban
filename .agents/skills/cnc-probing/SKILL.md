@@ -139,12 +139,12 @@ Which measuring op:
 | one height | just the `sequence` | report raw toolhead Z and datum-qualified `tipMachineZ` |
 | a profile along a line, a crown, "is it level along Y" | `surface_path` | crown X = symmetry centre, see "Reading a profile" |
 | "is it flat", a height map, a pocketed box | `surface_grid` | plane residual peak-to-valley + tilt |
-| where a block is and how big | `stock_outline` | needs an estimated centre and size |
+| edges of stock whose footprint is unverified | [centre-out stock walk](references/planning.md#centre-out-stock-edge-walk) | one centre datum, 2 mm maximum drop per station, first miss ends the direction |
 | a VERTICAL wall at N points (pocket side, boss face), a corner's shape | `wall_follow` | march, back off 2 mm, step along, march again — no retreat to the start line |
 | the RADIUS of an internal corner between two fitted walls | `corner` | bisector march, then radial marches from the fitted centre; needs `radius_max_mm` |
 | the whole perimeter of a pocket of UNKNOWN shape | `trace` (`probe_trace_perimeter`) | 0.1 mm crawl from a point inside; needs `bounds` + `max_perimeter_mm` |
 | a VERTICAL post/boss/hole diameter and centre | `probe_circle` | vertical-axis features only — a cylinder lying along Y is a `surface_path` across it |
-| edges of stock of estimated size | `sequence` side marches | start outside the bounded stock; shorten air travel using applicable measured edges |
+| direct side contact on stock with verified exterior approaches | `sequence` side marches or `stock_outline` | verify the descent column, probe-body clearance and bounded path to the face |
 | the probe brought to the datum and LEFT there for the touchscreen origin setup | `probe_approach_and_hold` | guarded approach, contact or stated datum, then HOLD; `stop_gcode_job` is the raise — see "Origin-setup handoff" |
 
 ### Re-locating a known part (re-registration)
@@ -454,13 +454,13 @@ entry point unless the complete return route is clear in the new orientation.
 - **Cylinders across the axis**: `surface_path` with `expected_profile: {"circle": {"center_x",
   "center_z_contact", "radius"}}` (stations > 0.7 R off the axis are refused); along the axis a
   plain path suffices.
-- **Side marches on stock of estimated size**: start outside the largest size, `max_travel_mm`
-  covers the whole uncertainty, first probe at mid-length; a miss records `no_contact` and the
-  sequence continues (`on_miss` default); a later reference to it refuses that op.
+- **Stock with an unverified footprint**: use the [centre-out stock edge walk](references/planning.md#centre-out-stock-edge-walk).
+  A camera estimate can inform bounds. Use contact and miss evidence to bracket each edge.
 
-**Block on the bed or in the chuck: `probe_stock_outline`.** Estimated centre + size, operator
-`start_z_machine` / `floor_z_machine`; finds the top at `top_points` (highest wins, holes
-ignored), marches the sides from `overextend_mm` outside at `top − side_depth_mm`, returns
+**Block with verified exterior descent columns: `probe_stock_outline`.** Verify the probe-body
+clearance and bounded path for each side approach before staging. The routine uses an estimated
+centre and size plus operator-stated or measured `start_z_machine` / `floor_z_machine`. It finds
+the top at `top_points` (highest wins, holes ignored) and marches the sides from `overextend_mm` outside at `top − side_depth_mm`, returns
 `centerMachine`, `sizeMm` (centre-to-centre), `sizePhysicalMm` (minus tip), `yawDeg`. Do NOT
 shorten `side_max_travel_mm` (default 25) to save time — a first outline missed a face 13.6 mm
 away with an 11 mm march. Also an op kind in `probe_program`.
@@ -571,6 +571,13 @@ The run ends with the head raised straight up to the traverse height (machine Z3
 `result.finalZ`), never at its start height — the next hop starts from there.
 
 ## Waiting on a job or procedure
+
+For the four-side centre-out walk, stage one program covering the whole walk. Deliver its
+confirmation URL first using the [motion-rule handoff](../cnc-motion-rules/SKILL.md).
+Then keep a background `start_gcode_job {job_id, wait_for_approval_ms}` poll on that job.
+A timeout leaves it staged. Continue polling until Luban records approval, rejection, or
+cancellation. Start on recorded approval and monitor to the terminal result without asking the
+operator to copy a code.
 
 Never read server logs. `get_gcode_job_status {job_id, wait_ms: 110000, since_event}` carries
 the whole story — state, `ending` (why it ended), the stored `result`, and events (runner
