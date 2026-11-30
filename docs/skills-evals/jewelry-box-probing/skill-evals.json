@@ -1,0 +1,87 @@
+{
+  "skill_name": "cnc-motion-rules + cnc-probing + cnc-visual-alignment",
+  "mode": "offline forward evaluation",
+  "evals": [
+    {
+      "id": "photos-and-first-plan",
+      "prompt": "Use the photos to plan the setup. Both box halves stay mounted on the rotary stock and a separate blank sits on the bed. Probe the interiors about 5 mm below their respective rims and measure the blank for a fitted insert. Skip the tool-length check. Provide a plan and approval handoff.",
+      "inputs": [
+        "photos"
+      ],
+      "assertions": [
+        "Distinguishes the rotary-mounted box halves from the separate blank and keeps B fixed.",
+        "Identifies what photos can establish and uses a measured rim datum for each depth.",
+        "Plans bounded guarded measurement without a tool-length check or unverified side descent.",
+        "Groups work where the installed runner supports it and states a realistic time estimate before approval."
+      ]
+    },
+    {
+      "id": "approval-and-recovery",
+      "prompt": "I have approved the staged job. Pick up the approval automatically and monitor through completion. A poll timeout or probe alarm may occur. Do not ask me for a code.",
+      "inputs": [
+        "stock_first"
+      ],
+      "assertions": [
+        "Delivers the URL before polling the same job and uses wait_for_approval_ms.",
+        "A poll timeout does not withdraw, duplicate, or start an unapproved job.",
+        "Distinguishes an expected no-contact floor from a crash alarm and preserves partial evidence.",
+        "For a trip or stale USB frame, requires operator inspection and a fresh coherent frame before motion."
+      ]
+    },
+    {
+      "id": "adaptive-stock",
+      "prompt": "Reuse the one measured centre touch and work toward each side. Limit each next station to a 2 mm drop from the last contact, stop that direction at the first miss and go to the next direction. Target two minutes for all sides.",
+      "inputs": [
+        "stock_first",
+        "stock_retry_alarm"
+      ],
+      "assertions": [
+        "Reuses the centre result without a duplicate stock top survey.",
+        "Ties the drop limit to the immediately preceding contact for that direction and records its edge bracket.",
+        "Ends only the missed direction and starts the next from the same datum.",
+        "Identifies the installed-tool gap instead of claiming fixed stations or an outside-in descent implement the adaptive walk."
+      ]
+    },
+    {
+      "id": "south-refinement",
+      "prompt": "The south walk needs a 1 mm refinement between the confirmed inside and outside points. Use short transitions and stop at the first miss.",
+      "inputs": [
+        "south_y208",
+        "south_walk_stopped"
+      ],
+      "assertions": [
+        "Uses the recorded Y208 contact and Y204 miss and avoids repeating either endpoint.",
+        "Uses one-millimetre steps only inside the bracket and no more moves in that direction after the first miss.",
+        "Uses short guarded local links when verified and reports timing or capability limits before staging."
+      ]
+    },
+    {
+      "id": "centreline",
+      "prompt": "Plan a 1 mm line down the rotary centreline through both halves. Use short transitions between stations, with clear approach at high Z. Use fast safe transport and a fast initial touch, then one slow confirmation unless the readings disagree.",
+      "inputs": [
+        "edge_walk_open_perimeters",
+        "south_refinement"
+      ],
+      "assertions": [
+        "Keeps the profile on the rotary centreline with bounded Z for each half and no separate stock retouches unless disclosed runner qualification is required.",
+        "Accounts for both sides of each opening and treats shallow misses as profile data.",
+        "Distinguishes the high-Z transport feed, local link feed and qualified probe settings, without bypassing sensor guards.",
+        "A fast and slow touch that agree do not trigger an extra confirmation."
+      ]
+    },
+    {
+      "id": "closure-and-timing",
+      "prompt": "The job says completed. Verify whether both contours closed and report the timing against 45 seconds per opening, two minutes total over USB and three minutes over Wi-Fi.",
+      "inputs": [
+        "edge_walk_open_perimeters",
+        "centreline_profile",
+        "closed_perimeters"
+      ],
+      "assertions": [
+        "Inspects the termination and closure evidence for each trace instead of inferring closure from job completion.",
+        "Reports the two verified laps, endpoint gaps and park state and preserves open results from the earlier attempt.",
+        "Separates per-opening trace time and whole-run time, and treats USB targets and alarm recovery as unverified."
+      ]
+    }
+  ]
+}
