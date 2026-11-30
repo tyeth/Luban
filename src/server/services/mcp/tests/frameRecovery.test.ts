@@ -135,6 +135,14 @@ function snapshot(frame: string, reliability: string, raw: { x: number; y: numbe
 }
 
 export const tests: Array<[string, () => void | Promise<void>]> = [
+    ['jewelry box USB recovery acceptance: an old echo or ambiguous fresh frame cannot prove reset', () => {
+        assert.equal(verifyWorkFrame(null, REPLY_AT), 'no-fresh-beat');
+        assert.equal(verifyWorkFrame(reading({ reliability: 'verified' }), REPLY_AT), 'no-fresh-beat');
+        assert.equal(verifyWorkFrame(reading({ frame: 'machine-frame' }), REPLY_AT), 'machine-frame');
+        assert.equal(verifyWorkFrame(reading({ rawImpossibleAsMachine: false }), REPLY_AT), 'consistent-unverified');
+        assert.equal(verifyWorkFrame(reading(), REPLY_AT), 'verified');
+    }],
+
     ['the frame restore carries no motion at all', () => {
         const report = validateGcode(WORK_FRAME_RESTORE_GCODE);
         assert.equal(report.motionLineCount, 0, 'no motion lines');

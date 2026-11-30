@@ -1,0 +1,52 @@
+{
+  "machine": "Snapmaker 2.0 A350",
+  "job_id": "b668904b1b68",
+  "status": "partial",
+  "units": "mm",
+  "coordinate_frame": "machine coordinates, reported at the toolhead",
+  "rotary_b_deg": 0,
+  "stock_top": {
+    "contact_machine": {
+      "x": 284,
+      "y": 267,
+      "z": 176.4
+    },
+    "repeat_spread_mm": 0
+  },
+  "additional_stock_top_contacts": [
+    {
+      "x": 284,
+      "y": 267,
+      "z": 176.4,
+      "repeat_spread_mm": 0
+    },
+    {
+      "x": 284,
+      "y": 289.25,
+      "z": 176.5,
+      "repeat_spread_mm": 0
+    },
+    {
+      "x": 284,
+      "y": 244.75,
+      "z": 176.5,
+      "repeat_spread_mm": 0
+    }
+  ],
+  "stock_side_contacts": [],
+  "rim_contacts": [],
+  "interior_perimeters": [],
+  "stop": {
+    "kind": "crash-alarm",
+    "channel": "probe",
+    "operation": "blank_outline",
+    "station": "west_1",
+    "last_acknowledged_command_target": {
+      "x": 253.5,
+      "y": 267,
+      "z": 194.5
+    },
+    "trigger_logged_during": "abort retract",
+    "confirmed_final_position": null
+  }
+}

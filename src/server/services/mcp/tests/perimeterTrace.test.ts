@@ -1,6 +1,7 @@
 import { strict as assert } from 'assert';
 
 import { releaseRetreatPatience } from '../marchCore';
+import jewelryBoxPockets from './fixtures/jewelryBoxPockets.json';
 import {
     ConfirmAt,
     TRACE_CYCLE_SECONDS,
@@ -139,6 +140,35 @@ function region(p: Xy): 'straight' | 'corner' | 'lobe' | 'other' {
 }
 
 export const tests: Array<[string, () => Promise<void> | void]> = [
+    ['jewelry box: both faceted openings close and a clipped envelope stays open', async () => {
+        const fixtureResults = await Promise.all(jewelryBoxPockets.pockets.map(async ({ id, vertices }) => {
+            const inside = (p: Xy) => vertices.every(([x, y], i) => {
+                const [nextX, nextY] = vertices[(i + 1) % vertices.length];
+                return (nextX - x) * (p.y - y) - (nextY - y) * (p.x - x) > 1e-9;
+            });
+            const bounds = { x0: -2, y0: -2, x1: 90, y1: 51 };
+            const traceParams = params({
+                bounds, fineStepMm: 0.25, coarseStepMm: 2, bumpMm: 0.25,
+                lineToleranceMm: 0.15, straightPoints: 3, tipRadiusMm: 1,
+            });
+            const start = { x: 42, y: 23 };
+            const direction = { x: 0, y: 1 };
+            const full = await tracePerimeter(simulate(inside).io, start, direction, 27, traceParams, silent);
+            assert.equal(full.ending.kind, 'closed', `${id}: ${full.ending.note}`);
+            assert.equal(full.closed, true);
+            assert.ok(Math.abs(full.headingTurnDeg) >= 350);
+            const first = full.perimeter[0].tipCentre;
+            assert.ok(Math.hypot(full.position.x - first.x, full.position.y - first.y) <= 2 + full.standoffMm + 0.002);
+            const partial = await tracePerimeter(simulate(inside).io, start, direction, 27,
+                { ...traceParams, bounds: { ...bounds, y0: 12 } }, silent);
+            assert.equal(partial.closed, false);
+            assert.equal(partial.ending.kind, 'bounds');
+            assert.ok(partial.perimeter.length > 20, 'the partial wall samples survive');
+            return full;
+        }));
+        assert.equal(fixtureResults.length, 2);
+    }],
+
     ['frame helpers: right-hand wall -> tangent is the inward normal turned +90; rotate is counter-clockwise', () => {
         assert.deepEqual(rotate({ x: 1, y: 0 }, 90), { x: 0, y: 1 });
         assert.deepEqual(tangentFor({ x: 0, y: -1 }, 'right'), { x: 1, y: 0 }, 'wall below, on the right: walk +X');

@@ -55,6 +55,32 @@ function parse(text: string, start = { x: 193.57, y: 247.05, z: 203.4 }) {
 }
 
 export const tests: Array<[string, () => void]> = [
+    ['jewelry box: the two centreline bands use bounded one-millimetre local links', () => {
+        const lines = ['G21', 'G90', 'G0 Z230.4'];
+        for (let y = 0; y <= 134; y++) {
+            if (y > 0) lines.push(`G0 X42 Y${y} Z230.4`);
+            if (y < 64 || y >= 71) lines.push(`G38.3 Z${y < 64 ? 219.4 : 213.3}`);
+        }
+        lines.push('G0 Z328', 'M2');
+        const parsed = parseProbingGcode(lines.join('\n'), {
+            startMachine: { x: 42, y: 0, z: 328 }, originOffset: ORIGIN, startB: 0, frame: 'machine',
+        });
+        const probes = parsed.steps.filter((step) => step.kind === 'probe');
+        assert.equal(probes.length, 128);
+        assert.ok(probes.every((step) => step.from.x === 42 && step.from.z === 230.4 && step.bDeg === 0));
+        assert.ok(probes.slice(0, 64).every((step) => step.target.z === 219.4));
+        assert.ok(probes.slice(64).every((step) => step.target.z === 213.3));
+        const links = classifyCamLinks(parsed.steps, 'stepped');
+        assert.equal(links.length, 134);
+        for (const link of links) {
+            const step = parsed.steps[link.stepIndex];
+            assert.ok(step.kind === 'move' && link.style === 'top');
+            assert.equal(step.from.z, 230.4);
+            assert.equal(step.target.z, 230.4);
+            assert.equal(step.target.y - step.from.y, 1);
+        }
+    }],
+
     ['a horizontal G38.2 is a side march, a -Z one is not; the threshold is 30 degrees off horizontal', () => {
         const pocket = parse(PASS2_TAIL);
         const probes = pocket.steps.filter((s) => s.kind === 'probe');

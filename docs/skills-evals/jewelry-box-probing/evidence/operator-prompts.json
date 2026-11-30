@@ -1,0 +1,330 @@
+[
+  {
+    "index": 1,
+    "timestamp": "2026-11-30T17:41:32.391Z",
+    "text": "I want to probe inside this jewelry box that I've bought. I've disconnected the hinges so that we can scan both sides. You'll see it's made out of irregular flat panels on the inside and the outside is a curved edge. So what we want to do is also scan the block of wood that I've put on the base plate, bed. And we're going to ensure that the perimeter is prepared for the fitting inside the jewelry box. And we're not going to probe the entire depth yet. We're just going to probe inside the perimeter down to a depth of about five millimeters<image name=[Image #1] path=\"C:/dev/misc/CAD/freecad/.codex-attachments/4cc547c3-355b-40d3-857e-9d945942e8bf/64967e9d-af75-41fc-abf6-28a41b369b90/1000028336.jpg\"></image><image name=[Image #2] path=\"C:/dev/misc/CAD/freecad/.codex-attachments/4cc547c3-355b-40d3-857e-9d945942e8bf/e597cbe2-bf2a-460d-8d84-ba0e7e5ac07b/1000028335.jpg\"></image><image name=[Image #3] path=\"C:/dev/misc/CAD/freecad/.codex-attachments/4cc547c3-355b-40d3-857e-9d945942e8bf/43a8cadd-912e-41e3-a098-821736bb73e0/1000028334.jpg\"></image>",
+    "images": [
+      "photos/1000028336.jpg",
+      "photos/1000028335.jpg",
+      "photos/1000028334.jpg"
+    ]
+  },
+  {
+    "index": 2,
+    "timestamp": "2026-11-30T17:41:46.488Z",
+    "text": "The eventual plan is that the box will contain a new carved wooden piece that fits perfectly inside",
+    "images": []
+  },
+  {
+    "index": 3,
+    "timestamp": "2026-11-30T17:42:42.538Z",
+    "text": "Everything is secured as long as you're moving at top Z then everything's fine and there's nothing in the way. And the probe is the standard approximately 20 mil probe tip in the standard protruding approximately 73 mil probe",
+    "images": []
+  },
+  {
+    "index": 4,
+    "timestamp": "2026-11-30T17:42:57.311Z",
+    "text": "Do not do the probe length check this time.",
+    "images": []
+  },
+  {
+    "index": 5,
+    "timestamp": "2026-11-30T17:44:19.828Z",
+    "text": "Approved. Don't make me type the code to you again. Just poll for the job approval after giving me the URL.",
+    "images": []
+  },
+  {
+    "index": 6,
+    "timestamp": "2026-11-30T17:56:24.809Z",
+    "text": "I'm keeping them on the rotary and they're effectively mounted on top of an existing bit of stock. So there's absolutely loads of clearance and everything's safe. You can traverse safely within the machine area, any of the machine area\n",
+    "images": []
+  },
+  {
+    "index": 7,
+    "timestamp": "2026-11-30T17:57:26.521Z",
+    "text": "No, you can experimentally find anything you need, but my assurances are enough.\n",
+    "images": []
+  },
+  {
+    "index": 8,
+    "timestamp": "2026-11-30T17:57:52.748Z",
+    "text": "I don't expect to have to babysit every single approval and every single move. I'm expecting a sequence of probes that are safely considered so that you can work out any concerns in advance and then continue on with our mission and finish it. Make sure there's a goal with the plan steps for each of my requirements from the original mission\n",
+    "images": []
+  },
+  {
+    "index": 9,
+    "timestamp": "2026-11-30T17:58:23.695Z",
+    "text": "Although the machine will be safely attended at all times, I won't be able to access the remote approval URLs, so I will not be able to approve anything after the initial program. So I'm expecting the initial program to cover as much as possible\n",
+    "images": []
+  },
+  {
+    "index": 10,
+    "timestamp": "2026-11-30T17:58:54.483Z",
+    "text": "Alternatively, my blanket approval from the start should be considered approval for every job once the human has confirmed over chat. You are welcome to use curl to request the approval code yourself and grant the job starting, assuming the human has approved in chat each job\n",
+    "images": []
+  },
+  {
+    "index": 11,
+    "timestamp": "2026-11-30T17:59:25.095Z",
+    "text": "I wrote the loop and rules and we are able to approve on a blanket commission base and also allowed to approve via chat on a per job basis.\n",
+    "images": []
+  },
+  {
+    "index": 12,
+    "timestamp": "2026-11-30T18:05:27.556Z",
+    "text": "G1 X127.000 Y234.000 Z328.000 F600; retreat to the march start (an ABORT raises straight up to the traverse height instead)\\\nThat looks dangerous, won't it move without raising first, also i don't understand the Z for this move\n\n",
+    "images": []
+  },
+  {
+    "index": 13,
+    "timestamp": "2026-11-30T18:06:32.351Z",
+    "text": "I said I won't be able to manually click approve on any more operations. You're going to have to do it yourself once I approve verbally in chat\n",
+    "images": []
+  },
+  {
+    "index": 14,
+    "timestamp": "2026-11-30T18:06:52.031Z",
+    "text": "There's no chat approval input for fuck's sake because you have to do it via curl\n",
+    "images": []
+  },
+  {
+    "index": 15,
+    "timestamp": "2026-11-30T18:09:39.705Z",
+    "text": "For fuck's sake, it was about two mil off of touching the wooden block",
+    "images": []
+  },
+  {
+    "index": 16,
+    "timestamp": "2026-11-30T18:09:55.415Z",
+    "text": "Do not do a slow ascent all the way. Get as close as you can before doing the final ascent",
+    "images": []
+  },
+  {
+    "index": 17,
+    "timestamp": "2026-11-30T18:10:47.301Z",
+    "text": "I'm here, make me approve it now for fuck's sake before I go out.",
+    "images": []
+  },
+  {
+    "index": 18,
+    "timestamp": "2026-11-30T18:11:14.429Z",
+    "text": "My Wi-Fi isn't working properly. Use curl to approve it immediately.",
+    "images": []
+  },
+  {
+    "index": 19,
+    "timestamp": "2026-11-30T18:11:34.789Z",
+    "text": "You can, I've specifically told you, I wrote the rules and I specifically state what the validity of rules are in this session.",
+    "images": []
+  },
+  {
+    "index": 20,
+    "timestamp": "2026-11-30T18:12:24.627Z",
+    "text": "That's not true. I absolutely have the ability to request approval and approve a series of jobs, even if you haven't yet thought of every possible element of the job, because the idea is I confirm verbally each element of the job afterwards",
+    "images": []
+  },
+  {
+    "index": 21,
+    "timestamp": "2026-11-30T18:12:35.341Z",
+    "text": "If you need the skills and rules updating so that you understand this more clearly and will not contradict me ever again, then we can do so in a future iteration",
+    "images": []
+  },
+  {
+    "index": 22,
+    "timestamp": "2026-11-30T18:14:05.940Z",
+    "text": "Why is it reprobing the same block on the same surface in nearly exactly the same position again? That's a ridiculous waste of all of our time.",
+    "images": []
+  },
+  {
+    "index": 23,
+    "timestamp": "2026-11-30T18:16:30.116Z",
+    "text": "That's going to mess where you're currently aiming.",
+    "images": []
+  },
+  {
+    "index": 24,
+    "timestamp": "2026-11-30T18:18:50.870Z",
+    "text": "Cleared.",
+    "images": []
+  },
+  {
+    "index": 25,
+    "timestamp": "2026-11-30T18:20:55.340Z",
+    "text": "Done. But why did you attempt to overestimate the size of the block rather than actually probing from the center outwards? You've picked a ridiculous tooling and probing strategy, and the guidance should indicate that's not a correct methodology. Please make an issue to correct the situation. Give me a document that we can keep updated with all the faults we find with the MCP tooling and skills and rules, because currently you've done a really shit job and failed to listen to my approval requests and done a really poor job of estimating the approximate area to probe and the methodology to probe with.",
+    "images": []
+  },
+  {
+    "index": 26,
+    "timestamp": "2026-11-30T19:34:53.777Z",
+    "text": "Now finish the probing. Reuse the measured stock top, find the edges from the centre out, and include both 5 mm inside traces in one program for me to approve.\n",
+    "images": []
+  },
+  {
+    "index": 27,
+    "timestamp": "2026-11-30T19:39:02.003Z",
+    "text": "Approved. Pick it up automatically, run the full program, and monitor it through to completion. Don’t ask me for a code.\n",
+    "images": []
+  },
+  {
+    "index": 28,
+    "timestamp": "2026-11-30T20:07:39.908Z",
+    "text": "ffs we need the south pass verified edge too. This has been almost 30minutes already\n",
+    "images": []
+  },
+  {
+    "index": 29,
+    "timestamp": "2026-11-30T20:07:54.287Z",
+    "text": "I expect this to take 40-90seconds not 40-90minutes\n",
+    "images": []
+  },
+  {
+    "index": 30,
+    "timestamp": "2026-11-30T20:25:57.940Z",
+    "text": "apprvd\n",
+    "images": []
+  },
+  {
+    "index": 31,
+    "timestamp": "2026-11-30T20:28:52.897Z",
+    "text": "No, a single point check is fucking useless. We're meant to be doing a staged walk across the south side to find the edge. Why are you doing anything different?\n",
+    "images": []
+  },
+  {
+    "index": 32,
+    "timestamp": "2026-11-30T20:29:28.015Z",
+    "text": "Do not ask me for approval but keep polling for the approval code after giving me the URL.\n",
+    "images": []
+  },
+  {
+    "index": 33,
+    "timestamp": "2026-11-30T20:30:00.231Z",
+    "text": "ffs you ignored me\n",
+    "images": []
+  },
+  {
+    "index": 34,
+    "timestamp": "2026-11-30T20:30:15.974Z",
+    "text": "never ask me for a fucking code\n",
+    "images": []
+  },
+  {
+    "index": 35,
+    "timestamp": "2026-11-30T20:31:39.297Z",
+    "text": "You fucking stupid, why would you continue scanning air?\n",
+    "images": []
+  },
+  {
+    "index": 36,
+    "timestamp": "2026-11-30T20:32:05.689Z",
+    "text": "You're wasting my fucking time. Do a one mil scan from the known area to the known edge approximately.\n",
+    "images": []
+  },
+  {
+    "index": 37,
+    "timestamp": "2026-11-30T20:32:17.688Z",
+    "text": "At a very high feed rate and a very short intersperse gap, I do not want to wait for this.\n",
+    "images": []
+  },
+  {
+    "index": 38,
+    "timestamp": "2026-11-30T20:32:53.108Z",
+    "text": "Make sure all of this is filed document because I'm totally pissed off at the way you've used the tooling today\n",
+    "images": []
+  },
+  {
+    "index": 39,
+    "timestamp": "2026-11-30T20:33:22.992Z",
+    "text": "Why is the next job not queued? Why are you doing anything else first?\n",
+    "images": []
+  },
+  {
+    "index": 40,
+    "timestamp": "2026-11-30T20:34:31.001Z",
+    "text": "Why have you wasted my time so much today? This was meant to be staging a probe sequence where you start with a center point and work towards the sides. Nothing more, nothing less. And it should have stopped at any failure where the descending between steps was more than two mil. And it shouldn't have continued after that in that direction at all. It should have moved to the next direction to scan. And I'm expecting this to take no more than a couple of minutes for everything\n",
+    "images": []
+  },
+  {
+    "index": 41,
+    "timestamp": "2026-11-30T20:36:52.031Z",
+    "text": "Update Luban issue #343 and the probing guidance with the exact workflow: one centre touch, a 2 mm drop limit, stop each direction at the first miss, and two minutes for all four sides. Include automatic approval polling without a code. Include the document\n",
+    "images": []
+  },
+  {
+    "index": 42,
+    "timestamp": "2026-11-30T20:40:42.425Z",
+    "text": "Now attempt to plan the probing of the two jewelry box halves on the rotary stock\n",
+    "images": []
+  },
+  {
+    "index": 43,
+    "timestamp": "2026-11-30T20:41:57.117Z",
+    "text": "If it was me, I'd do a one millimetre continuous line down the center line of the rotary stop probing the depth because that way you'd encounter every edge and I would assume that you wouldn't want to deviate more than plus or minus ten mil assuming approximately 40 mil from the center point of the rotary axis upwards vertically being your horizontal line and not changing the vertical plus or minus ten from that\n",
+    "images": []
+  },
+  {
+    "index": 44,
+    "timestamp": "2026-11-30T20:42:04.730Z",
+    "text": "The tailstock will not get in the way.\n",
+    "images": []
+  },
+  {
+    "index": 45,
+    "timestamp": "2026-11-30T20:44:22.252Z",
+    "text": "Stage it and afterwards we will assume that they are holes and we will therefore probe the inside edge of both the jewellery box halves, doing a continuous internal perimeter scan\n",
+    "images": []
+  },
+  {
+    "index": 46,
+    "timestamp": "2026-11-30T20:44:53.465Z",
+    "text": "It had better not be retreating to the full Z between positions. It should only be doing small transitions between steps\n",
+    "images": []
+  },
+  {
+    "index": 47,
+    "timestamp": "2026-11-30T20:47:46.857Z",
+    "text": "aprvd\n",
+    "images": []
+  },
+  {
+    "index": 48,
+    "timestamp": "2026-11-30T20:50:05.734Z",
+    "text": "For fuck's sake, did you not go down the centre line of the rotary axis or something? Did you try and do it over the existing wooden block that's separate from the rotary axis?\n",
+    "images": []
+  },
+  {
+    "index": 49,
+    "timestamp": "2026-11-30T20:50:37.197Z",
+    "text": "Why is it moving between sections at such a slow rate? The feed should be approximately three thousand millimetres a minute.\n",
+    "images": []
+  },
+  {
+    "index": 50,
+    "timestamp": "2026-11-30T20:51:24.076Z",
+    "text": "Make sure the document's updated with all of these problems. I'm expecting the feed rate to go exceptionally high in fast moves and even be very high during an initial probe and then reduce to much slower for like 300 millimetre a minute for the final confirm touch. We need to double confirm touches unless there's ambiguity between the fast touch and slow touch\n",
+    "images": []
+  },
+  {
+    "index": 51,
+    "timestamp": "2026-11-30T20:51:46.342Z",
+    "text": "We DONT need to double confirm touches unless there's ambiguity between the fast touch and slow touch\n",
+    "images": []
+  },
+  {
+    "index": 52,
+    "timestamp": "2026-11-30T21:33:21.758Z",
+    "text": "Approved. Pick it up automatically, run both inside-perimeter scans, and monitor them through to completion. Don’t ask me for a code. Verify that both contours actually close.\n",
+    "images": []
+  },
+  {
+    "index": 53,
+    "timestamp": "2026-11-30T22:04:54.265Z",
+    "text": "Update the document so that we have this recorded in terms of time and the ideal estimate from me, which would be approximately a couple of minutes. So we effectively need to compensate the feed rate and the transitions to be as quick as possible. Now this assumes that I'm plugged in over USB rather than Wi-Fi. But USB was losing sync with the position quite commonly when the probe alarm fired and couldn't be reset properly. So there's a few things to fix\n",
+    "images": []
+  },
+  {
+    "index": 54,
+    "timestamp": "2026-11-30T22:06:08.853Z",
+    "text": "I'd accept three minutes over Wi-Fi, but I'm estimating it should be able to do a really quick scan in about 45 seconds at most per big hole that we just scanned\n",
+    "images": []
+  }
+]

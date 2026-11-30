@@ -1,0 +1,326 @@
+[
+  {
+    "path": "survey/frame-01.jpg",
+    "machine": {
+      "x": -9,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060676785
+  },
+  {
+    "path": "survey/frame-02.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060679998
+  },
+  {
+    "path": "survey/frame-03.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060682987
+  },
+  {
+    "path": "survey/frame-04.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060685905
+  },
+  {
+    "path": "survey/frame-05.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060688707
+  },
+  {
+    "path": "survey/frame-06.jpg",
+    "machine": {
+      "x": 329,
+      "y": 10,
+      "z": 328
+    },
+    "capturedAt": 1796060691542
+  },
+  {
+    "path": "survey/frame-07.jpg",
+    "machine": {
+      "x": 329,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060694254
+  },
+  {
+    "path": "survey/frame-08.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060697304
+  },
+  {
+    "path": "survey/frame-09.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060700216
+  },
+  {
+    "path": "survey/frame-10.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060703426
+  },
+  {
+    "path": "survey/frame-11.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060706229
+  },
+  {
+    "path": "survey/frame-12.jpg",
+    "machine": {
+      "x": -9,
+      "y": 74.4,
+      "z": 328
+    },
+    "capturedAt": 1796060709442
+  },
+  {
+    "path": "survey/frame-13.jpg",
+    "machine": {
+      "x": -9,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060712134
+  },
+  {
+    "path": "survey/frame-14.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060715014
+  },
+  {
+    "path": "survey/frame-15.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060717817
+  },
+  {
+    "path": "survey/frame-16.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060720664
+  },
+  {
+    "path": "survey/frame-17.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060723472
+  },
+  {
+    "path": "survey/frame-18.jpg",
+    "machine": {
+      "x": 329,
+      "y": 138.8,
+      "z": 328
+    },
+    "capturedAt": 1796060726250
+  },
+  {
+    "path": "survey/frame-19.jpg",
+    "machine": {
+      "x": 329,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060729169
+  },
+  {
+    "path": "survey/frame-20.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060732150
+  },
+  {
+    "path": "survey/frame-21.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060735034
+  },
+  {
+    "path": "survey/frame-22.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060738008
+  },
+  {
+    "path": "survey/frame-23.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060740858
+  },
+  {
+    "path": "survey/frame-24.jpg",
+    "machine": {
+      "x": -9,
+      "y": 203.2,
+      "z": 328
+    },
+    "capturedAt": 1796060743599
+  },
+  {
+    "path": "survey/frame-25.jpg",
+    "machine": {
+      "x": -9,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060746259
+  },
+  {
+    "path": "survey/frame-26.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060749051
+  },
+  {
+    "path": "survey/frame-27.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060751919
+  },
+  {
+    "path": "survey/frame-28.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060755207
+  },
+  {
+    "path": "survey/frame-29.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060758164
+  },
+  {
+    "path": "survey/frame-30.jpg",
+    "machine": {
+      "x": 329,
+      "y": 267.6,
+      "z": 328
+    },
+    "capturedAt": 1796060761245
+  },
+  {
+    "path": "survey/frame-31.jpg",
+    "machine": {
+      "x": 329,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060764134
+  },
+  {
+    "path": "survey/frame-32.jpg",
+    "machine": {
+      "x": 261.4,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060767340
+  },
+  {
+    "path": "survey/frame-33.jpg",
+    "machine": {
+      "x": 193.8,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060770085
+  },
+  {
+    "path": "survey/frame-34.jpg",
+    "machine": {
+      "x": 126.2,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060773030
+  },
+  {
+    "path": "survey/frame-35.jpg",
+    "machine": {
+      "x": 58.6,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060775961
+  },
+  {
+    "path": "survey/frame-36.jpg",
+    "machine": {
+      "x": -9,
+      "y": 332,
+      "z": 328
+    },
+    "capturedAt": 1796060778925
+  }
+]

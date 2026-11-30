@@ -317,7 +317,11 @@ export const tests: Array<[string, () => void | Promise<void>]> = [
         Object.assign(startDeps, {
             '../../../lib/logger': () => ({}),
             '../../machine/ConnectionManager': { connectionManager: connection },
-            '../jobs': { jobManager: manager, TERMINAL_JOB_STATES: jobEnding.TERMINAL_JOB_STATES },
+            '../jobs': { jobManager: manager, TERMINAL_JOB_STATES: jobEnding.TERMINAL_JOB_STATES, approvalHandoff: () => 'agent' },
+            '../probing': { clearProcedureStop: () => undefined },
+            '../jobTiming': require('../jobTiming'),
+            '../jobEnding': jobEnding,
+            '../procedureLimits': require('../procedureLimits'),
             '../registry': { McpToolError: Error },
             '../probeFeed': { probeFeedService: { assertNoOvertravel: () => undefined } },
             './machine': { assertFreshHeartbeat: () => undefined },
@@ -332,6 +336,12 @@ export const tests: Array<[string, () => void | Promise<void>]> = [
         await assert.rejects(async () => handlers.start_gcode_job.handler({ job_id: stagedJob.id, confirm_token: 'invented' }), /not approved/);
         assert.strictEqual(runnerCalls, 0);
         assert.strictEqual(commands, 0);
+        const timedOut = await handlers.start_gcode_job.handler({ job_id: stagedJob.id, wait_for_approval_ms: 1 });
+        assert.strictEqual(timedOut.timed_out, true);
+        assert.strictEqual(timedOut.job.id, stagedJob.id);
+        assert.strictEqual(stagedJob.state, 'awaiting_confirmation');
+        assert.strictEqual(stagedJob.tokenUsed, false);
+        assert.strictEqual(runnerCalls, 0);
         sequence++;
         await assert.rejects(runner, /after staging/);
         sequence--;
@@ -339,12 +349,27 @@ export const tests: Array<[string, () => void | Promise<void>]> = [
         await assert.rejects(runner, /connection changed/);
         assert.strictEqual(commands, 0);
         // An idle controller between procedure commands is not an idle server runner.
-        stagedJob.state = 'approved'; stagedJob.confirmToken = 'human'; stagedJob.approvedAt = Date.now();
         const active = manager.submit('', 'active procedure', 'cnc', validateGcode(''), 'procedure');
         active.state = 'started'; manager.setActive(active);
-        await assert.rejects(async () => handlers.start_gcode_job.handler({ job_id: stagedJob.id, confirm_token: 'human' }), /still active/);
+        const waiting = handlers.start_gcode_job.handler({ job_id: stagedJob.id, wait_for_approval_ms: 1000, wait_ms: 100 });
+        assert.strictEqual(stagedJob.agentWaiting, true);
+        let confirmStatus = 0;
+        const response = {
+            writeHead(code: number) { confirmStatus = code; },
+            end() { /* Browser response only; the token is never passed into the start tool. */ },
+        } as unknown as http.ServerResponse;
+        manager.handleConfirmRequest({ method: 'POST' } as http.IncomingMessage, response, `/confirm/${stagedJob.id}/approve`);
+        assert.strictEqual(confirmStatus, 200);
+        await assert.rejects(waiting, /still active/);
         assert.strictEqual(stagedJob.tokenUsed, false);
-        assert.strictEqual(runnerCalls, 0);
+        manager.setActive(null);
+        const completed = await handlers.start_gcode_job.handler({ job_id: stagedJob.id, wait_for_approval_ms: 1000, wait_ms: 100 });
+        assert.strictEqual(completed.job.id, stagedJob.id);
+        assert.strictEqual(completed.job.state, 'completed');
+        assert.strictEqual(stagedJob.approval?.source, 'operator');
+        assert.strictEqual(stagedJob.tokenUsed, true);
+        assert.strictEqual(runnerCalls, 1);
+        assert.strictEqual(commands, 0);
     }],
 
     ['workspace changes invalidate prior approvals even after reapproval, but permit freshly staged jobs', () => {

@@ -1,0 +1,109 @@
+{
+  "case": "jewelry-box-probing",
+  "observed": {
+    "transport": "wifi",
+    "top": {
+      "contactZMm": 176.4
+    },
+    "stockSouth": {
+      "lastContactYmm": 207,
+      "firstMissYmm": 206,
+      "refinementSeconds": 78
+    },
+    "centreline": {
+      "stations": 128,
+      "stockChecks": 3,
+      "totalSeconds": 2281,
+      "leftCrossings": [
+        [
+          125,
+          126
+        ],
+        [
+          169,
+          170
+        ]
+      ],
+      "rightCrossings": [
+        [
+          194,
+          195
+        ],
+        [
+          239,
+          240
+        ]
+      ]
+    },
+    "openAttempt": {
+      "jobCompleted": true,
+      "closed": [
+        false,
+        false
+      ],
+      "reason": "bounds"
+    },
+    "closedAttempt": {
+      "jobCompleted": true,
+      "totalSeconds": 1764,
+      "traceSeconds": [
+        881,
+        882
+      ],
+      "closed": [
+        true,
+        true
+      ],
+      "points": [
+        472,
+        472
+      ],
+      "depthMm": [
+        5,
+        5
+      ],
+      "tipEndpointGapMm": [
+        2.1186,
+        2.1256
+      ],
+      "headToFirstContactMm": [
+        2.232,
+        2.3909
+      ],
+      "headClosureLimitMm": 2.5
+    },
+    "usbAlarmRecovery": {
+      "source": "operator report",
+      "reproduced": false
+    }
+  },
+  "acceptance": {
+    "stockEdgeWalk": {
+      "maximumDropMm": 2,
+      "coarseDirections": 4,
+      "centreTouches": 1,
+      "stopOnFirstMiss": true,
+      "targetTotalSeconds": 120
+    },
+    "perimeters": {
+      "targetPerOpeningSeconds": 45,
+      "targetUsbTotalSeconds": 120,
+      "acceptableWifiTotalSeconds": 180,
+      "requireBothClosed": true
+    },
+    "approval": {
+      "oneForCompleteWalk": true,
+      "deliverUrlBeforePolling": true,
+      "codeRequiredFromOperator": false
+    },
+    "motion": {
+      "clearTopZTravelFeedMmMin": 3000,
+      "preferredConfirmationFeedMmMin": 300,
+      "repeatConfirmationOnlyWhenAmbiguous": true
+    },
+    "usbRecovery": {
+      "requiresFreshPositionAndFrame": true,
+      "preservesPartialMeasurements": true
+    }
+  }
+}
